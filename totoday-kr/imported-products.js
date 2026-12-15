@@ -2986,5 +2986,89 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처에서 제공한 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 길이를 재고, 발볼은 가장 넓은 부분에서 측정하세요.",
     "source": "https://shop.tiktok.com/vn/pdp/giay-the-thao-nam-3at-qf25-chong-tham-nuoc-de-cao-su/1729933103344093255"
+  },
+  {
+    "id": "shoe-1731108768127813876",
+    "name": "1606 메쉬 러닝 스니커즈",
+    "originalName": "Giày chạy bộ nam siêu nhẹ, giày bóng chuyền, chơi thể thao Ms 1606 Sport Giày Thể Thao",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9373d3a204b2478ea8a9d471acb1b1a7~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9373d3a204b2478ea8a9d471acb1b1a7~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/94a00f1a1263417c95eeef67b0d946c2~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c29c3a73997f428e9d2f923f13f84415~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/1788fa7b34d748b098531fd1b9c747be~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/92307f15cf04413f97696b4806bc0ad5~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/20da70f02b604459b6e319289eb4eda7~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/447e158429fc4747aeb0ff6ddc64dda4~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "화이트",
+      "베이지",
+      "블랙",
+      "올리브"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "메쉬 갑피와 레이스업 구조를 갖춘 남성 스포츠 스니커즈입니다.",
+    "specs": [
+      "메쉬 갑피",
+      "끈으로 조절하는 로우컷 디자인"
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "36",
+        "22.5",
+        "8.5"
+      ],
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "23.5",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ],
+      [
+        "44",
+        "27.5",
+        "10.5–11"
+      ]
+    ],
+    "chartNote": "판매처에서 제공한 참고 치수입니다. 색상별 주문 가능 사이즈는 판매처에서 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-chay-bo-sieu-nhe-add-eqt-de-chong-tron-truot-size-39-44/1731108768127813876"
   }
 ];
