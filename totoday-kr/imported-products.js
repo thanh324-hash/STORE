@@ -2344,12 +2344,19 @@ window.IMPORTED_PRODUCTS = [
     "currency": "KRW",
     "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29ce422b51964b54a9048e899f16d217~tplv-aphluv4xwc-resize-webp:800:800.webp",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29ce422b51964b54a9048e899f16d217~tplv-aphluv4xwc-resize-webp:800:800.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29ce422b51964b54a9048e899f16d217~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29e3dc64a8ab4239bc00f1622023b2d2~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8e4a8d28f8d04c8294d9d83ce69b6119~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8b4530fcf0534dce939a6b400696f85d~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8748d88b462149e894684e0016b4e507~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/62a7da354ba64b1c8e8620d841707746~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ea62aef16a1741a78f33e0e29809daae~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6796768810e0446dae962415386066b9~tplv-aphluv4xwc-resize-webp:800:800.webp"
     ],
     "colors": [
-      "블랙",
       "화이트",
-      "그레이"
+      "블랙",
+      "옐로"
     ],
     "category": "shoes",
     "imported": true,
@@ -2360,7 +2367,45 @@ window.IMPORTED_PRODUCTS = [
       "고무 아웃솔",
       "판매처 옵션 기준 사이즈"
     ],
-    "source": "https://shop.tiktok.com/vn/pdp/1733491380659717680"
+    "source": "https://shop.tiktok.com/vn/pdp/1733491380659717680",
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "39",
+        "24.1–24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "24.6–25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.1–25.5",
+        "10"
+      ],
+      [
+        "42",
+        "25.6–26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "26.1–26.5",
+        "10.5"
+      ],
+      [
+        "44",
+        "26.5–27",
+        "11"
+      ]
+    ],
+    "chartNote": "판매처 제공 참고 치수입니다. 36–38 사이즈의 실측 정보는 확인 중입니다."
   },
   {
     "id": "shoe-1738826902895101274",
