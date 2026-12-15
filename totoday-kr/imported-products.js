@@ -3162,5 +3162,123 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "발뒤꿈치부터 가장 긴 발가락까지 재세요. 발볼이 넓거나 발등이 높으면 한 사이즈 크게, 발이 좁으면 평소 사이즈 또는 한 사이즈 작게 선택하는 것을 권장합니다.",
     "source": "https://shop.tiktok.com/vn/pdp/1735641918763271764"
+  },
+  {
+    "id": "shoe-1731788827132397174",
+    "name": "푸마 스피드캣 OG 레드",
+    "originalName": "PUMA Speedcat OG Red",
+    "price": 259000,
+    "currency": "KRW",
+    "image": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+    "images": [
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/sv01/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/sv02/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/sv03/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/sv04/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/bv/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/mod01/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/mod02/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/mod03/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers",
+      "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/398846/02/mod04/fnd/PNA/fmt/png/Speedcat-OG-Men%27s-Sneakers"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "colors": [
+      "레드/화이트"
+    ],
+    "description": "낮은 실루엣과 흰색 사이드 스트라이프가 돋보이는 레이싱 스타일 스니커즈입니다.",
+    "specs": [
+      "스웨이드 폼스트립",
+      "고무 밑창",
+      "모델 398846_02"
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이 (cm)"
+    ],
+    "chart": [
+      [
+        "35.5",
+        "22"
+      ],
+      [
+        "36",
+        "22.5"
+      ],
+      [
+        "37",
+        "23"
+      ],
+      [
+        "37.5",
+        "23.5"
+      ],
+      [
+        "38",
+        "24"
+      ],
+      [
+        "38.5",
+        "24.5"
+      ],
+      [
+        "39",
+        "25"
+      ],
+      [
+        "40",
+        "25.5"
+      ],
+      [
+        "40.5",
+        "26"
+      ],
+      [
+        "41",
+        "26.5"
+      ],
+      [
+        "42",
+        "27"
+      ],
+      [
+        "42.5",
+        "27.5"
+      ],
+      [
+        "43",
+        "28"
+      ],
+      [
+        "44",
+        "28.5"
+      ],
+      [
+        "44.5",
+        "29"
+      ],
+      [
+        "45",
+        "29.5"
+      ],
+      [
+        "46",
+        "30"
+      ],
+      [
+        "46.5",
+        "30.5"
+      ],
+      [
+        "47",
+        "31"
+      ],
+      [
+        "48/48.5",
+        "32"
+      ]
+    ],
+    "chartNote": "TikTok 판매처의 공용 사이즈 가이드입니다. 주문 가능한 사이즈와 재고는 원본 매장에서 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-the-thao-unisex-speedcat-og-mau-do-thiet-ke-thoi-trang/1731788827132397174"
   }
 ];
