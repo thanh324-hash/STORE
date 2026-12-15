@@ -774,9 +774,14 @@ window.IMPORTED_PRODUCTS = [
     "originalName": "Áo Khoác Gió Trần Bông Quả Trám 3 Lớp",
     "price": 50000,
     "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b84aa5619fb84753871da8eacfac9221~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b84aa5619fb84753871da8eacfac9221~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b84aa5619fb84753871da8eacfac9221~tplv-aphluv4xwc-resize-webp:800:800.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b84aa5619fb84753871da8eacfac9221~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/fd9bf99d8f8b433782acf1adc497f031~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3f1d70f8f03a40d9bccbed10db7c9630~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7634c277eb84457cbf43a7f86053ec1c~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5ebf508e7a1446a18700fa217e954776~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bdb28dd4e326486d8e1424549a19e74b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
     ],
     "colors": [
       "블랙",
@@ -822,9 +827,13 @@ window.IMPORTED_PRODUCTS = [
     "originalName": "Áo Khoác Da Nam Kenz Trend",
     "price": 50000,
     "currency": "KRW",
-    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b9fc1bffe74848008bb06548b3c2288c~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b9fc1bffe74848008bb06548b3c2288c~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
     "images": [
-      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b9fc1bffe74848008bb06548b3c2288c~tplv-o3syd03w52-resize-webp:800:800.webp"
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b9fc1bffe74848008bb06548b3c2288c~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/614108a79f384e20b86aab2367f30378~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b6b74a51a07d4ca3b2def3334cb28a8e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/0cdad29661f54a0db9b07e63e770218b~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8c406b1c9249459b9688314c64241f44~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
     ],
     "colors": [
       "블랙",
@@ -870,9 +879,12 @@ window.IMPORTED_PRODUCTS = [
     "originalName": "Áo khoác bomber dù hai lớp trượt nước",
     "price": 50000,
     "currency": "KRW",
-    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f90d592927b94952bd0bd30bfe4cc000~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f90d592927b94952bd0bd30bfe4cc000~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
     "images": [
-      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f90d592927b94952bd0bd30bfe4cc000~tplv-o3syd03w52-resize-webp:800:800.webp"
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f90d592927b94952bd0bd30bfe4cc000~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/09ecb409f7e0403f8c05e555f5430b24~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/17395308b4134b998136511dc73f7fd1~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9280201fad5940d6aa3bcb17d2c7ca54~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
     ],
     "colors": [
       "블랙",
@@ -918,9 +930,14 @@ window.IMPORTED_PRODUCTS = [
     "originalName": "Áo Khoác Nam Thu Đông Kẻ Caro Chất Nỉ 2 Da",
     "price": 50000,
     "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9c1b8fe794384e8390bedaa8908e4074~tplv-aphluv4xwc-resize-webp:600:800.webp",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9c1b8fe794384e8390bedaa8908e4074~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9c1b8fe794384e8390bedaa8908e4074~tplv-aphluv4xwc-resize-webp:600:800.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9c1b8fe794384e8390bedaa8908e4074~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/aa3034e00299459b8e887751975cc766~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0fc949ecec8c45b6a831ae5f64d92a2f~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6e82db8d660e4965a5e13bcd1637ec93~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6c8b3cffd7e84f73a2ef89cd6d24b474~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2af5b172d3a747e4961af2c7057d8e24~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
     ],
     "colors": [
       "블랙",
@@ -2212,5 +2229,423 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
     "source": "https://shop.tiktok.com/vn/pdp/1730650574127728760"
+  },
+  {
+    "id": "shoe-1733775401428289452",
+    "name": "베이직 플랫 유니섹스 스니커즈",
+    "originalName": "Giày Thể Thao Nam Nữ Đế Bằng - Thiết Kế Năng Động",
+    "price": 65000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4bf575d90c714225aabfff562b307c6f~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4bf575d90c714225aabfff562b307c6f~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "그레이"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용",
+      "데일리/운동 겸용",
+      "고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1733775401428289452"
+  },
+  {
+    "id": "shoe-1732736831434033047",
+    "name": "LAKINTA 데일리 소프트 스니커즈",
+    "originalName": "Giày sneaker nam nữ LAKINTA GHY1",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8d12970fef2f4f579a2abc8d913e2af2~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8d12970fef2f4f579a2abc8d913e2af2~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "그레이"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용",
+      "데일리/운동 겸용",
+      "고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1732736831434033047"
+  },
+  {
+    "id": "shoe-1733854124616484231",
+    "name": "화이트 쿠션 겨울 유니섹스 스니커즈",
+    "originalName": "Giày thể thao mùa đông mới unisex phong cách TikTok",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/24fdad36f55f4ca58994fd10999b16e9~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/24fdad36f55f4ca58994fd10999b16e9~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "그레이"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용",
+      "데일리/운동 겸용",
+      "고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1733854124616484231"
+  },
+  {
+    "id": "shoe-1733491380659717680",
+    "name": "GA-52 라인 포인트 스니커즈",
+    "originalName": "Giày Thể Thao Nam Nữ Full Size 36-44 GA-52",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29ce422b51964b54a9048e899f16d217~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/29ce422b51964b54a9048e899f16d217~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "그레이"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용",
+      "데일리/운동 겸용",
+      "고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1733491380659717680"
+  },
+  {
+    "id": "shoe-1738826902895101274",
+    "name": "모던 핫트렌드 유니섹스 스니커즈",
+    "originalName": "Giày Thể Thao Nam Nữ Hot Trend thiết kế hiện đại",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/19e9db3495344707af04ddc6a8a4e0c5~tplv-aphluv4xwc-resize-webp:768:768.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/19e9db3495344707af04ddc6a8a4e0c5~tplv-aphluv4xwc-resize-webp:768:768.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "그레이"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용",
+      "데일리/운동 겸용",
+      "고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738826902895101274"
+  },
+  {
+    "id": "shoe-1733147729081763827",
+    "name": "FAYMAR 경량 러닝 스니커즈",
+    "originalName": "ONKE FAYMAR giày chạy bộ unisex thoáng khí",
+    "price": 70000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/58f1ceac68c845b0b288abbd183821fd~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/58f1ceac68c845b0b288abbd183821fd~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "그레이"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용",
+      "데일리/운동 겸용",
+      "고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ],
+      [
+        "45",
+        "265"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1733147729081763827"
   }
 ];
