@@ -3070,5 +3070,99 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처에서 제공한 참고 치수입니다. 색상별 주문 가능 사이즈는 판매처에서 확인해 주세요.",
     "source": "https://shop.tiktok.com/vn/pdp/giay-chay-bo-sieu-nhe-add-eqt-de-chong-tron-truot-size-39-44/1731108768127813876"
+  },
+  {
+    "id": "shoe-1735641918763271764",
+    "name": "ONMAX 스몰 세일보트 유니섹스 스니커즈",
+    "originalName": "ONMAX SmallSailboat",
+    "price": 230000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/618d250e3ac54ce896ee046ebd0cad97~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/618d250e3ac54ce896ee046ebd0cad97~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/700bf3ff90924c7e9ab0f744e7cc6779~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2f762503009e4b63bdacf61cee2817c4~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6adb99f08fc54de48566e26f98c06267~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/962eae23bc1c423fa476b696715cfc7b~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1051aa65bbf94fa1b946c589a29d27ea~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ed3c17adf9b34ecf930b4c32935fa038~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9f4c50dc54294c599a65df05a4dfedc7~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0600d5d63b194022b658df85a2e08d36~tplv-aphluv4xwc-resize-webp:800:1066.webp"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "colors": [
+      "화이트/레드",
+      "화이트/블루",
+      "크림",
+      "레드",
+      "블랙/퍼플",
+      "브라운",
+      "화이트/터쿼이즈",
+      "화이트/옐로"
+    ],
+    "description": "세일 패널과 컬러 아웃솔을 적용한 남녀공용 로우탑 스니커즈입니다. 판매처에서 예약 주문 상품으로 안내합니다.",
+    "specs": [
+      "갑피: 인조 가죽 및 직물",
+      "안감: 오솔라이트 및 직물",
+      "밑창: 고무, 높이 50 mm",
+      "판매처 예약 주문 상품"
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "발길이 (mm)"
+    ],
+    "chart": [
+      [
+        "35",
+        "225"
+      ],
+      [
+        "36",
+        "230"
+      ],
+      [
+        "37",
+        "235"
+      ],
+      [
+        "38",
+        "240"
+      ],
+      [
+        "39",
+        "245"
+      ],
+      [
+        "40",
+        "250"
+      ],
+      [
+        "41",
+        "255"
+      ],
+      [
+        "42",
+        "260"
+      ],
+      [
+        "43",
+        "265"
+      ],
+      [
+        "44",
+        "270"
+      ],
+      [
+        "45",
+        "275"
+      ],
+      [
+        "46",
+        "280"
+      ]
+    ],
+    "chartNote": "판매처 기준 참고 치수입니다. 발볼이 넓거나 발등이 높은 경우 한 사이즈 크게 선택하는 것을 권장합니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1735641918763271764"
   }
 ];
