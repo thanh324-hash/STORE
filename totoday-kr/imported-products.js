@@ -1,5 +1,67 @@
 window.IMPORTED_PRODUCTS = [
   {
+    "id": "maillard-jacket",
+    "name": "빈티지 스탠드넥 기모 재킷",
+    "originalName": "Áo khoác da nam cổ đứng kiểu Maillard lót nỉ",
+    "price": 63000,
+    "currency": "KRW",
+    "image": "assets/imported/maillard-jacket-1.webp",
+    "images": [
+      "assets/imported/maillard-jacket-1.webp",
+      "assets/imported/maillard-jacket-2.webp",
+      "assets/imported/maillard-jacket-3.webp",
+      "assets/imported/maillard-jacket-4.webp",
+      "assets/imported/maillard-jacket-5.webp"
+    ],
+    "colors": [
+      "브라운",
+      "블랙",
+      "그레이"
+    ],
+    "category": "men-jackets",
+    "imported": true,
+    "description": "빈티지한 색감과 스탠드넥이 특징인 캐주얼 재킷입니다. 판매처에서 기모 안감으로 안내합니다.",
+    "chart": [
+      [
+        "M",
+        "155–165",
+        "45–53"
+      ],
+      [
+        "L",
+        "160–170",
+        "53–60"
+      ],
+      [
+        "XL",
+        "165–175",
+        "60–66"
+      ],
+      [
+        "2XL",
+        "170–180",
+        "66–73"
+      ],
+      [
+        "3XL",
+        "175–185",
+        "73–80"
+      ],
+      [
+        "4XL",
+        "180–190",
+        "80–90"
+      ],
+      [
+        "5XL",
+        "185–195",
+        "90–100"
+      ]
+    ],
+    "chartNote": "판매처의 키와 몸무게 기준 추천 사이즈로, 체형과 원하는 핏에 따라 달라질 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738755331813509088"
+  },
+  {
     "currency": "KRW",
     "category": "men-jackets",
     "imported": true,
