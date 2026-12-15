@@ -2851,5 +2851,85 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처가 제공한 참고 치수입니다.",
     "source": "https://shop.tiktok.com/vn/pdp/giay-the-thao-nam-lakinta-g529-sneaker-co-thap-de-cao-su-em-ai-chat-lieu-vai-thoang-khi/1729610983142099863"
+  },
+  {
+    "id": "shoe-1729933103344093255",
+    "name": "QF25 블랙 로우컷 스니커즈",
+    "originalName": "3AT-QF25 Giày Thể Thao Nam",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f30725a22b0b46cd9798edc6b757b966~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f30725a22b0b46cd9798edc6b757b966~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/7b6f7833a2a14f3ebc4f47db5d8df0c9~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/b42311b82f1e461c81d38b60ffb67e0c~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e15d50179225422091592390a35ba565~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/d9c59793532647988e1bfcfe4f78d31a~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "블랙/레드"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "검은색 갑피와 평평한 고무 밑창을 조합한 남성 로우컷 스니커즈입니다.",
+    "specs": [
+      "로우컷",
+      "고무 밑창"
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "36",
+        "22.5",
+        "8.5"
+      ],
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "23.5",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ],
+      [
+        "44",
+        "27.5",
+        "10.5–11"
+      ]
+    ],
+    "chartNote": "판매처에서 제공한 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 길이를 재고, 발볼은 가장 넓은 부분에서 측정하세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-the-thao-nam-3at-qf25-chong-tham-nuoc-de-cao-su/1729933103344093255"
   }
 ];
