@@ -2654,5 +2654,1637 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
     "source": "https://shop.tiktok.com/vn/pdp/1733147729081763827"
+  },
+  {
+    "id": "shoe-1730090077230893975",
+    "name": "LAKINTA GF69 에어 메쉬 스니커즈",
+    "originalName": "Giày thể thao nam LAKINTA GF69",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8d45bd46f9454730bf0f641ee6046fd1~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8d45bd46f9454730bf0f641ee6046fd1~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1730090077230893975"
+  },
+  {
+    "id": "shoe-1738244301827114428",
+    "name": "아웃도어 방수 트레킹 스니커즈",
+    "originalName": "Giày nam mẫu mới 2026 leo núi chống nước",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738244301827114428"
+  },
+  {
+    "id": "shoe-1738989341675259242",
+    "name": "쿠션 두꺼운 경량 러닝화",
+    "originalName": "Giày chạy bộ đế dày unisex nhẹ thoáng khí",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/969906f9a86a47b4aef53a850378058a~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/969906f9a86a47b4aef53a850378058a~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738989341675259242"
+  },
+  {
+    "id": "shoe-1738924202390684825",
+    "name": "키높이 코리안 데일리 스니커즈",
+    "originalName": "Giày sneaker nam đế cao phong cách Hàn Quốc",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5d1e24d85fa84e16a8ad9d5c12a63274~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5d1e24d85fa84e16a8ad9d5c12a63274~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738924202390684825"
+  },
+  {
+    "id": "shoe-1732870269604169153",
+    "name": "청년층 트렌드 플랫폼 스니커즈",
+    "originalName": "Giày thể thao thường ngày đế dày thời trang",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/d1f9d5b2f2884106895bb5f8eb46792e~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/d1f9d5b2f2884106895bb5f8eb46792e~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1732870269604169153"
+  },
+  {
+    "id": "shoe-1732858440052606002",
+    "name": "GA05 블랙 레더 스니커즈",
+    "originalName": "Giày thể thao nam GA05 da cao cấp",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/985b01e741ad4ac3b656111bcbe5f95c~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/985b01e741ad4ac3b656111bcbe5f95c~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1732858440052606002"
+  },
+  {
+    "id": "shoe-1733946620620015566",
+    "name": "GBN 소가죽 화이트 솔 스니커즈",
+    "originalName": "GB&N Giày thể thao da bò sáp 001",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6fe94320a3294a9dabc79e93cde08952~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6fe94320a3294a9dabc79e93cde08952~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1733946620620015566"
+  },
+  {
+    "id": "shoe-1731787178365389722",
+    "name": "FTT 모노그램 레더 스니커즈",
+    "originalName": "Giày da nam sneaker thể thao FTT Leather",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80bfefd20e11432799adbbf3cfd3001e~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80bfefd20e11432799adbbf3cfd3001e~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1731787178365389722"
+  },
+  {
+    "id": "shoe-1729746112227281432",
+    "name": "GS0118 레더 레이스업 스니커즈",
+    "originalName": "Giày da nam thể thao buộc dây GS0118",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dc54c6a2d4b24b35a0aad63693793e92~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dc54c6a2d4b24b35a0aad63693793e92~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1729746112227281432"
+  },
+  {
+    "id": "shoe-1734137878469445547",
+    "name": "블랙 워터프루프 데일리 슈즈",
+    "originalName": "Giày nam da đen chống trượt chống nước",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5835b908182d4330953e98541952309b~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/5835b908182d4330953e98541952309b~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1734137878469445547"
+  },
+  {
+    "id": "shoe-1734143227079722442",
+    "name": "레트로 마틴 플랫폼 슈즈",
+    "originalName": "Giày Martin cổ thấp nam phong cách retro",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ee3e860e93154fda96678fb3bbcf8575~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/ee3e860e93154fda96678fb3bbcf8575~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1734143227079722442"
+  },
+  {
+    "id": "shoe-1735954450378229093",
+    "name": "GAT 리벨 슬립온 스니커즈",
+    "originalName": "Giày sục nam nữ Gat Slip On Panacea Rebel",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e5dbec1e2e664fdba32403ae6139c6dd~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e5dbec1e2e664fdba32403ae6139c6dd~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1735954450378229093"
+  },
+  {
+    "id": "shoe-1729891021585287319",
+    "name": "3cm 소프트 로퍼 슬립온",
+    "originalName": "Giày lười nam nữ đế thấp 3cm",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c4576bc0c4194af9805d3a81c8cddbb5~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/c4576bc0c4194af9805d3a81c8cddbb5~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1729891021585287319"
+  },
+  {
+    "id": "shoe-1738899545182340317",
+    "name": "빈티지 패턴 로퍼",
+    "originalName": "Fern store MALL Giày Loafers cổ điển",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/471972d49ca44c3783051f34a14217bf~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/471972d49ca44c3783051f34a14217bf~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738899545182340317"
+  },
+  {
+    "id": "shoe-1735008407732585577",
+    "name": "캔버스 베이직 로퍼",
+    "originalName": "Giày lười basic nam nữ canvas size 36-44",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/adbb70e653ba467f95566bd8c85d3e03~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/adbb70e653ba467f95566bd8c85d3e03~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1735008407732585577"
+  },
+  {
+    "id": "shoe-1738778233978848857",
+    "name": "메탈 버클 유니섹스 로퍼",
+    "originalName": "Giày nữ nam phối khóa kim loại thanh lịch",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9649bf27694e49d18d48391822c374da~tplv-aphluv4xwc-resize-webp:800:784.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9649bf27694e49d18d48391822c374da~tplv-aphluv4xwc-resize-webp:800:784.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738778233978848857"
+  },
+  {
+    "id": "shoe-1731410963558532277",
+    "name": "호스빗 모카 레더 로퍼",
+    "originalName": "Giày Horsebit Moca đen da bò",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/324afa55a34147fda712d3c605a15d13~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/324afa55a34147fda712d3c605a15d13~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1731410963558532277"
+  },
+  {
+    "id": "shoe-1738244295234782849",
+    "name": "아웃도어 논슬립 하이킹화",
+    "originalName": "Giày leo núi nam chống trượt đế dày",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738244295234782849"
+  },
+  {
+    "id": "shoe-1738244311910942598",
+    "name": "방수 트레킹 캐주얼화",
+    "originalName": "Giày thể thao du lịch chống nước nam",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738244311910942598"
+  },
+  {
+    "id": "shoe-1738244303665071864",
+    "name": "두꺼운 아웃도어 데일리화",
+    "originalName": "Giày thể thao đế dày phong cách thường ngày",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738244303665071864"
+  },
+  {
+    "id": "shoe-1738244301827114428b",
+    "name": "베이직 하이킹 스니커즈",
+    "originalName": "Giày leo núi phong cách basic nam nữ",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738244301827114428b"
+  },
+  {
+    "id": "shoe-1738989341675259242b",
+    "name": "에어 쿠션 워킹 스니커즈",
+    "originalName": "Giày đi bộ thể thao đệm đàn hồi unisex",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/969906f9a86a47b4aef53a850378058a~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/969906f9a86a47b4aef53a850378058a~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738989341675259242b"
+  },
+  {
+    "id": "shoe-1738924202390684825b",
+    "name": "데일리 키높이 화이트 스니커즈",
+    "originalName": "Giày sneaker trắng đế cao đi học đi làm",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5d1e24d85fa84e16a8ad9d5c12a63274~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5d1e24d85fa84e16a8ad9d5c12a63274~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738924202390684825b"
+  },
+  {
+    "id": "shoe-1738244295234782849b",
+    "name": "트레킹 논슬립 쿠션화",
+    "originalName": "Giày leo núi chống trượt đế dày unisex",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/22b7428c7a74446096b8d0b89a599687~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "specs": [
+      "남녀공용 데일리 슈즈",
+      "논슬립 고무 아웃솔",
+      "판매처 옵션 기준 사이즈"
+    ],
+    "chart": [
+      [
+        "36",
+        "220"
+      ],
+      [
+        "37",
+        "225"
+      ],
+      [
+        "38",
+        "230"
+      ],
+      [
+        "39",
+        "235"
+      ],
+      [
+        "40",
+        "240"
+      ],
+      [
+        "41",
+        "245"
+      ],
+      [
+        "42",
+        "250"
+      ],
+      [
+        "43",
+        "255"
+      ],
+      [
+        "44",
+        "260"
+      ]
+    ],
+    "chartHeaders": [
+      "EU 사이즈",
+      "권장 발길이(mm)"
+    ],
+    "chartNote": "발길이는 참고용 환산값입니다. 주문 전 판매처 옵션과 발볼 정보를 확인해 주세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738244295234782849b"
   }
 ];
