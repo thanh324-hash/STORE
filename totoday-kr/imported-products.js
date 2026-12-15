@@ -3081,13 +3081,11 @@ window.IMPORTED_PRODUCTS = [
     "images": [
       "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/618d250e3ac54ce896ee046ebd0cad97~tplv-aphluv4xwc-resize-webp:800:800.webp",
       "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/700bf3ff90924c7e9ab0f744e7cc6779~tplv-aphluv4xwc-resize-webp:800:800.webp",
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2f762503009e4b63bdacf61cee2817c4~tplv-aphluv4xwc-resize-webp:800:800.webp",
       "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6adb99f08fc54de48566e26f98c06267~tplv-aphluv4xwc-resize-webp:800:800.webp",
       "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/962eae23bc1c423fa476b696715cfc7b~tplv-aphluv4xwc-resize-webp:800:800.webp",
       "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1051aa65bbf94fa1b946c589a29d27ea~tplv-aphluv4xwc-resize-webp:800:800.webp",
       "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ed3c17adf9b34ecf930b4c32935fa038~tplv-aphluv4xwc-resize-webp:800:800.webp",
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9f4c50dc54294c599a65df05a4dfedc7~tplv-aphluv4xwc-resize-webp:800:800.webp",
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0600d5d63b194022b658df85a2e08d36~tplv-aphluv4xwc-resize-webp:800:1066.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9f4c50dc54294c599a65df05a4dfedc7~tplv-aphluv4xwc-resize-webp:800:800.webp"
     ],
     "category": "shoes",
     "imported": true,
@@ -3162,7 +3160,7 @@ window.IMPORTED_PRODUCTS = [
         "280"
       ]
     ],
-    "chartNote": "판매처 기준 참고 치수입니다. 발볼이 넓거나 발등이 높은 경우 한 사이즈 크게 선택하는 것을 권장합니다.",
+    "chartNote": "발뒤꿈치부터 가장 긴 발가락까지 재세요. 발볼이 넓거나 발등이 높으면 한 사이즈 크게, 발이 좁으면 평소 사이즈 또는 한 사이즈 작게 선택하는 것을 권장합니다.",
     "source": "https://shop.tiktok.com/vn/pdp/1735641918763271764"
   }
 ];
