@@ -3640,5 +3640,147 @@ window.IMPORTED_PRODUCTS = [
     "chartNote": "판매처 제공 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 측정하세요.",
     "source": "https://shop.tiktok.com/vn/pdp/giay-cao-nam-t-tra-a214-nau-toi-danh-mau-handmade-patina/1729890344796588537",
     "hasSourceVideo": true
+  },
+  {
+    "id": "shoe-1731100053224720889",
+    "name": "T&Tra T228 화이트 플랫폼 스니커즈",
+    "price": 129000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/484a635b6f3d4b58bb93e2f79e17fa39~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/484a635b6f3d4b58bb93e2f79e17fa39~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b887d30ded6743438a5e808b1848a6f0~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a6e6e9248ffe43ca84a2924b8687d18f~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c3667aeb3df444209724242f0224270b~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a3dd5fed403c440eb27dd6d559e96d7e~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "화이트"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "흰색 로우컷 플랫폼 스니커즈입니다. 나파 소가죽 갑피와 EVA 밑창을 사용합니다.",
+    "specs": [
+      "나파 소가죽 갑피",
+      "EVA 밑창 및 키높이 인솔",
+      "판매처 표기 키높이 옵션 6·8·10 cm"
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "24",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ]
+    ],
+    "chartNote": "판매처의 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 길이를 재고, 발볼은 가장 넓은 부분에서 측정하세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-cao-nam-t-tra-t228-trang-sieu-nhe-thiet-ke-hien-dai/1731100053224720889",
+    "hasSourceVideo": true,
+    "video": "media/shoes/t228-ko.mp4"
+  },
+  {
+    "id": "shoe-1730974363336608249",
+    "name": "T&Tra T167 블랙 청키 더비",
+    "price": 169000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3567e5816ee044c8acca3a737745fed5~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3567e5816ee044c8acca3a737745fed5~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6cfa9b54952a4c29b07fa6fd87295112~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a1b5934955f743d199b43e7b9e2adfc3~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7940a675b1414ec7b5e7870ce2dff5b8~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/99db7fe9570b44539e2e22acb55ff0be~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "발등을 끈으로 여미는 블랙 더비입니다. 두꺼운 톱니형 밑창과 자연스러운 가죽 결이 특징입니다.",
+    "specs": [
+      "나파 소가죽 갑피",
+      "청키 러그 밑창",
+      "판매처 표기 키높이 9 cm"
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "24",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ]
+    ],
+    "chartNote": "판매처의 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 길이를 재고, 발볼은 가장 넓은 부분에서 측정하세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-cao-nam-t-tra-t167-den-soc-sieu-nhe-chong-doc/1730974363336608249",
+    "hasSourceVideo": true,
+    "video": "media/shoes/t167-ko.mp4"
   }
 ];
