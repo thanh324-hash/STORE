@@ -3500,5 +3500,145 @@ window.IMPORTED_PRODUCTS = [
       "발볼 (cm)"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/giay-slip-on-nam-da-bo-ftt-leather-sieu-nhe-thanh-lich/1731836349104555351"
+  },
+  {
+    "id": "shoe-1731615500236982777",
+    "name": "T&Tra A215 레드 파티나 슬립온",
+    "price": 169000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bfb30d04490b43389468a705c572fa45~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bfb30d04490b43389468a705c572fa45~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c89dbcc09d91482992a6db1d401e1875~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b3213ea8532e453895c0ddd136a8dc58~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f2db5fcb79d4485f894158c48645aa9f~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e286d2481bad443ab00c4257275fc3b3~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/640f98e7af6b44bebf553c2aa1c53ae8~tplv-aphluv4xwc-resize-webp:800:1000.webp"
+    ],
+    "colors": [
+      "레드 브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "끈 없이 신는 드레스 슈즈입니다. 붉은 파티나 색감과 매끈한 앞코가 특징입니다.",
+    "specs": [
+      "파티나 마감",
+      "판매처 표기 키높이 6 cm"
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "24",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ]
+    ],
+    "chartNote": "판매처 제공 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 측정하세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-tang-chieu-cao-nam-t-tra-a215-do-do-danh-mau-handmade/1731615500236982777",
+    "hasSourceVideo": true
+  },
+  {
+    "id": "shoe-1729890344796588537",
+    "name": "T&Tra A214 다크 브라운 옥스퍼드",
+    "price": 169000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/83ee667ca6354c0d9ca91da109fa13ce~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/83ee667ca6354c0d9ca91da109fa13ce~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/824d78efb2af413aa71cced0b3329e6c~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/797ff751abae4b96b5ce1f1ca7b10307~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5a590a55326a4c568b3841b69256880d~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0c0d4401448d467fa064110b99126b31~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4457e6d07741419ca9df69c97a2438bf~tplv-aphluv4xwc-resize-webp:800:1000.webp"
+    ],
+    "colors": [
+      "다크 브라운"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "다크 브라운 파티나와 끈을 여미는 옥스퍼드 형태의 드레스 슈즈입니다.",
+    "specs": [
+      "파티나 마감",
+      "판매처 표기 키높이 6 cm"
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chart": [
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "24",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ]
+    ],
+    "chartNote": "판매처 제공 참고 치수입니다. 발뒤꿈치부터 가장 긴 발가락까지 측정하세요.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-cao-nam-t-tra-a214-nau-toi-danh-mau-handmade-patina/1729890344796588537",
+    "hasSourceVideo": true
   }
 ];
