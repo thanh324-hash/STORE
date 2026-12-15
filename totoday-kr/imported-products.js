@@ -2236,14 +2236,25 @@ window.IMPORTED_PRODUCTS = [
     "originalName": "Giày sneaker nam nữ LAKINTA GHY1",
     "price": 50000,
     "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8d12970fef2f4f579a2abc8d913e2af2~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/911e2f7ac3b445828b2813b9a089d3eb~tplv-aphluv4xwc-resize-webp:800:800.webp",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8d12970fef2f4f579a2abc8d913e2af2~tplv-aphluv4xwc-resize-webp:800:800.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/911e2f7ac3b445828b2813b9a089d3eb~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3de259e900154f128a9a36cf94b7787b~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dd25748b9f3b45ac85954d01aa011d97~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f67e98f300434e07937c8d3921575141~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/53f07054d46b4a22b8800bbc17343a73~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/de61a6e2d0c94a8ab660f24f802d0459~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/88836a4ca9aa4bcfbdf333be5586bc8e~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ca0e8e83cc004f0680a7bc56ac038759~tplv-aphluv4xwc-resize-webp:800:800.webp"
     ],
     "colors": [
-      "블랙",
       "화이트",
-      "그레이"
+      "블랙",
+      "핑크",
+      "브라운",
+      "오렌지",
+      "그레이",
+      "블루"
     ],
     "category": "shoes",
     "imported": true,
