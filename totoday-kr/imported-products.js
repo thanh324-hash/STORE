@@ -2782,5 +2782,74 @@ window.IMPORTED_PRODUCTS = [
       "판매처 옵션 기준 사이즈"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/1731410963558532277"
+  },
+  {
+    "id": "shoe-1729610983142099863",
+    "name": "G529 로우컷 메쉬 스니커즈",
+    "originalName": "Giày Thể Thao Nam Lakinta giày sneaker nam hàn quốc cổ thấp G529",
+    "price": 50000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/223398de607e4f3489cd3b09c3426f6e~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/223398de607e4f3489cd3b09c3426f6e~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a02e7f4f258d44cdb9cc42647e7a5db5~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/70313ad9e2f44cb58a3b9a1d08ee5197~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f15367e164f6443fbfba7d8cc513872d~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f5d62dc726454d22a5e8474229c06aca~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4df375cf40584b57a3aacd68c29e5953~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e094263a843048258fc803b5086f46ae~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "그레이",
+      "블랙",
+      "화이트"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "description": "낮은 발목 라인과 메쉬 갑피를 적용한 남성 스니커즈입니다.",
+    "specs": [
+      "로우컷",
+      "메쉬 갑피",
+      "고무 밑창"
+    ],
+    "chart": [
+      [
+        "39",
+        "24.1–24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "24.6–25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.1–25.5",
+        "10"
+      ],
+      [
+        "42",
+        "25.6–26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "26.1–26.5",
+        "10.5"
+      ],
+      [
+        "44",
+        "26.5–27",
+        "11"
+      ]
+    ],
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "chartNote": "판매처가 제공한 참고 치수입니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/giay-the-thao-nam-lakinta-g529-sneaker-co-thap-de-cao-su-em-ai-chat-lieu-vai-thoang-khi/1729610983142099863"
   }
 ];
