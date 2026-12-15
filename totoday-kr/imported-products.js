@@ -769,54 +769,6 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1738786164737607392"
   },
   {
-    "id": "unisex-1738702925098420119",
-    "name": "유니섹스 블랙 윈드 브레이커 봄버",
-    "originalName": "XẢ hàng Hotrendd Áo Khoác Gió DSQ Nam Nữ",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/649937541ab24e3fbf76b6b67a6e4b5e~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/649937541ab24e3fbf76b6b67a6e4b5e~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1738702925098420119"
-  },
-  {
     "id": "unisex-1738504925459219843",
     "name": "다이아 퀼팅 3중 방풍 재킷",
     "originalName": "Áo Khoác Gió Trần Bông Quả Trám 3 Lớp",
@@ -1105,54 +1057,6 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1736570630853919932"
   },
   {
-    "id": "unisex-1735286430386849790",
-    "name": "페이스 커버 후드 집업",
-    "originalName": "Áo Khoác Hoodie Peek Full Face",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4c45a29c669640a2afff73171c2790cf~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4c45a29c669640a2afff73171c2790cf~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1735286430386849790"
-  },
-  {
     "id": "unisex-1733693039826404831",
     "name": "박시 퀼팅 패딩 재킷",
     "originalName": "DAVUBA I Áo Phao Bông Tấm Boxy",
@@ -1297,54 +1201,6 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1737266426020398087"
   },
   {
-    "id": "unisex-1738444110154991011",
-    "name": "테디 자수 박시 봄버",
-    "originalName": "Áo Khoác BomBer Gấu Thêu Xù",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/477b45efe5ef4042b0d166e3939c0e39~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/477b45efe5ef4042b0d166e3939c0e39~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1738444110154991011"
-  },
-  {
     "id": "unisex-1738632319063327993",
     "name": "라이트 UV 방풍 봄버",
     "originalName": "Áo Khoác Gió Bomber Nam Nữ hai Lớp",
@@ -1439,54 +1295,6 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
     "source": "https://shop.tiktok.com/vn/pdp/1738738427270890990"
-  },
-  {
-    "id": "unisex-1733862274390656914",
-    "name": "플리스 라이닝 오버핏 패딩",
-    "originalName": "Áo Phao Suông lót lông nam nữ",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c777ed6e9b514a75aff5af3041a324d7~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c777ed6e9b514a75aff5af3041a324d7~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1733862274390656914"
   },
   {
     "id": "unisex-1737902621329032847",
@@ -1873,54 +1681,6 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1732077952015502233"
   },
   {
-    "id": "unisex-1738355019740251296",
-    "name": "초경량 UV 봄버 재킷",
-    "originalName": "Áo khoác Gió Kiểu bomber 2 lớp",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c99e8e21e8b546f0a3d68ce7be558438~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/c99e8e21e8b546f0a3d68ce7be558438~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1738355019740251296"
-  },
-  {
     "id": "unisex-1737980692599899352",
     "name": "박시 벨벳 터치 재킷",
     "originalName": "Áo Khoác Nam Nữ Fom Boxy Chất Da Nhung",
@@ -1969,54 +1729,6 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1737980692599899352"
   },
   {
-    "id": "unisex-1729736542990731392",
-    "name": "나노 방풍 3중 봄버",
-    "originalName": "Áo Khoác Bomber EMPO MK CLEVER",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e2481833c32b4fda82592fb133543f56~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e2481833c32b4fda82592fb133543f56~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1729736542990731392"
-  },
-  {
     "id": "unisex-1731440013674974184",
     "name": "웜 플리스 하이넥 패딩",
     "originalName": "Áo phao nam chần bông lót lông",
@@ -2063,54 +1775,6 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
     "source": "https://shop.tiktok.com/vn/pdp/1731440013674974184"
-  },
-  {
-    "id": "unisex-1738709267871794995",
-    "name": "오버핏 워시드 데님 재킷",
-    "originalName": "Áo Khoác jean nam nữ Unisex FABUMAN",
-    "price": 50000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/196e78f903884a21a44898cc1fae9cd2~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/196e78f903884a21a44898cc1fae9cd2~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "그레이",
-      "아이보리"
-    ],
-    "category": "unisex",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 오버핏 아우터입니다. 데일리 코디에 편하게 매치할 수 있는 디자인으로 소개된 상품입니다.",
-    "chart": [
-      [
-        "S",
-        "155–165",
-        "45–55"
-      ],
-      [
-        "M",
-        "160–170",
-        "50–65"
-      ],
-      [
-        "L",
-        "165–175",
-        "60–75"
-      ],
-      [
-        "XL",
-        "170–180",
-        "70–85"
-      ],
-      [
-        "2XL",
-        "175–185",
-        "80–95"
-      ]
-    ],
-    "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
-    "source": "https://shop.tiktok.com/vn/pdp/1738709267871794995"
   },
   {
     "id": "unisex-1738790590065837918",
@@ -2207,5 +1871,341 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "판매처의 옵션 및 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
     "source": "https://shop.tiktok.com/vn/pdp/1735884273516644249"
+  },
+  {
+    "id": "unisex-1738715035484456693",
+    "name": "클래식 아메리칸 PU 레더 재킷",
+    "originalName": "Áo khoác da nam Mỹ cổ điển ngắn phong cách đường phố thu",
+    "price": 65000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/eb93d3f33d9340d6861c464fd8052364~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/eb93d3f33d9340d6861c464fd8052364~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738715035484456693"
+  },
+  {
+    "id": "unisex-1734008619396400893",
+    "name": "유니섹스 아메리칸 PU 레더 재킷",
+    "originalName": "Áo khoác da PU unisex kiểu dáng mùa thu phong cách Mỹ",
+    "price": 65000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8a34f8646b8c41e8a903154706cacd47~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8a34f8646b8c41e8a903154706cacd47~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1734008619396400893"
+  },
+  {
+    "id": "unisex-1738567709981443632",
+    "name": "Lansboter 나폴레옹 레더 재킷",
+    "originalName": "Lansboter Áo khoác da phong cách Napoleon nam nữ",
+    "price": 70000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dc42975d947744e2bf87b10b7166e6b2~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dc42975d947744e2bf87b10b7166e6b2~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738567709981443632"
+  },
+  {
+    "id": "unisex-1738709267871794995",
+    "name": "FABUMAN 오버핏 워시드 데님 재킷",
+    "originalName": "Áo khoác jean nam nữ Unisex FABUMAN",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/196e78f903884a21a44898cc1fae9cd2~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/196e78f903884a21a44898cc1fae9cd2~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738709267871794995"
+  },
+  {
+    "id": "unisex-1729563786874554648",
+    "name": "멀티컬러 레트로 데님 재킷",
+    "originalName": "Áo khoác jean nam nữ 6 màu phong cách basic Hàn Quốc",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ad244b62e1ad47c4bae38c0880f625c4~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ad244b62e1ad47c4bae38c0880f625c4~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1729563786874554648"
+  },
+  {
+    "id": "unisex-1738509116524758312",
+    "name": "프리미엄 오피스 데님 재킷",
+    "originalName": "Áo khoác denim nam phong cách công sở cao cấp",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/342fa8a757424619aa1badfcda212f1b~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/342fa8a757424619aa1badfcda212f1b~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1738509116524758312"
+  },
+  {
+    "id": "unisex-1730650574127728760",
+    "name": "클린핏 오버핏 데님 재킷",
+    "originalName": "Áo khoác jean nam cao cấp form rộng Hàn Quốc",
+    "price": 60000,
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e9b6661e9f384a4a82f3de156f9d07b9~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e9b6661e9f384a4a82f3de156f9d07b9~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "colors": [
+      "블랙",
+      "브라운",
+      "그레이"
+    ],
+    "category": "unisex",
+    "imported": true,
+    "description": "TikTok Shop에서 확인한 프리미엄 무드의 남녀공용 아우터입니다. 깔끔한 실루엣과 데일리 코디 활용도를 중심으로 소개된 상품입니다.",
+    "chart": [
+      [
+        "S",
+        "155–165",
+        "45–55"
+      ],
+      [
+        "M",
+        "160–170",
+        "50–65"
+      ],
+      [
+        "L",
+        "165–175",
+        "60–75"
+      ],
+      [
+        "XL",
+        "170–180",
+        "70–85"
+      ],
+      [
+        "2XL",
+        "175–185",
+        "80–95"
+      ]
+    ],
+    "chartNote": "판매처 옵션과 실측을 기준으로 선택해 주세요. 체형과 원하는 핏에 따라 차이가 있을 수 있습니다.",
+    "source": "https://shop.tiktok.com/vn/pdp/1730650574127728760"
   }
 ];
