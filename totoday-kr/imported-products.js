@@ -2637,26 +2637,81 @@ window.IMPORTED_PRODUCTS = [
     "id": "shoe-1735954450378229093",
     "name": "GAT 리벨 슬립온 스니커즈",
     "originalName": "Giày sục nam nữ Gat Slip On Panacea Rebel",
-    "price": 50000,
+    "price": 69000,
     "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e5dbec1e2e664fdba32403ae6139c6dd~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0c9407936055444cb06584ae5f4bf0da~tplv-aphluv4xwc-resize-webp:800:800.webp",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/e5dbec1e2e664fdba32403ae6139c6dd~tplv-aphluv4xwc-resize-webp:800:800.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0c9407936055444cb06584ae5f4bf0da~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/84445e671d9a4e1787f7616552e4fb80~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/73b962dbbfe74f02bf648e19f1152020~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5e1800f2a5914ba39721aee93a8c8451~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1f07e2c1305640d5aeeabb7812e2c4ff~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/07d21360b8c64a35bb27e6084b74b131~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a06398c605d64f2696f1c5a4bd0c5137~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dcd9f44a64fb414c85f354b12b73880a~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80ed396caf3b40fe8a5a3c5de5ab1fae~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/06313c4f281d4c53b91b3c59462ea403~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ebfdc7ea2f1e4ed89a8f869825063aba~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3fa53e40403f4a6abda175a8802df91c~tplv-aphluv4xwc-resize-webp:800:1071.webp"
     ],
     "colors": [
-      "블랙",
-      "화이트",
-      "브라운"
+      "아이보리/그린",
+      "아이보리/브라운",
+      "아이보리/블랙",
+      "아이보리/핑크"
     ],
     "category": "shoes",
     "imported": true,
-    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "description": "뒤꿈치가 열린 남녀공용 스니커즈 뮬입니다. 측면 배색과 평평한 밑창이 특징입니다.",
     "specs": [
-      "남녀공용 데일리 슈즈",
-      "논슬립 고무 아웃솔",
-      "판매처 옵션 기준 사이즈"
+      "남녀공용",
+      "오픈 힐",
+      "플랫 밑창"
     ],
-    "source": "https://shop.tiktok.com/vn/pdp/1735954450378229093"
+    "source": "https://shop.tiktok.com/vn/pdp/1735954450378229093",
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (mm)"
+    ],
+    "chart": [
+      [
+        "36",
+        "230"
+      ],
+      [
+        "37",
+        "235"
+      ],
+      [
+        "38",
+        "240"
+      ],
+      [
+        "39",
+        "245"
+      ],
+      [
+        "40",
+        "250"
+      ],
+      [
+        "41",
+        "255"
+      ],
+      [
+        "42",
+        "260"
+      ],
+      [
+        "43",
+        "265"
+      ],
+      [
+        "44",
+        "270"
+      ]
+    ],
+    "chartNote": "판매처 기준 36–44 사이즈입니다. 두 사이즈 사이에 해당하면 큰 사이즈를 권장합니다."
   },
   {
     "id": "shoe-1729891021585287319",
