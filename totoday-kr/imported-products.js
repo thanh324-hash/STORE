@@ -2434,32 +2434,6 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1738826902895101274"
   },
   {
-    "id": "shoe-1733147729081763827",
-    "name": "FAYMAR 경량 러닝 스니커즈",
-    "originalName": "ONKE FAYMAR giày chạy bộ unisex thoáng khí",
-    "price": 70000,
-    "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/58f1ceac68c845b0b288abbd183821fd~tplv-aphluv4xwc-resize-webp:800:800.webp",
-    "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/58f1ceac68c845b0b288abbd183821fd~tplv-aphluv4xwc-resize-webp:800:800.webp"
-    ],
-    "colors": [
-      "블랙",
-      "화이트",
-      "그레이"
-    ],
-    "category": "shoes",
-    "imported": true,
-    "description": "TikTok Shop에서 확인한 남녀공용 데일리 스니커즈입니다. 가벼운 착화감과 일상·운동 코디를 위한 디자인으로 소개된 상품입니다.",
-    "specs": [
-      "남녀공용",
-      "데일리/운동 겸용",
-      "고무 아웃솔",
-      "판매처 옵션 기준 사이즈"
-    ],
-    "source": "https://shop.tiktok.com/vn/pdp/1733147729081763827"
-  },
-  {
     "id": "shoe-1738924202390684825",
     "name": "키높이 코리안 데일리 스니커즈",
     "originalName": "Giày sneaker nam đế cao phong cách Hàn Quốc",
