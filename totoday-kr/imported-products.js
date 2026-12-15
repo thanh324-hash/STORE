@@ -3280,5 +3280,225 @@ window.IMPORTED_PRODUCTS = [
     ],
     "chartNote": "TikTok 판매처의 공용 사이즈 가이드입니다. 주문 가능한 사이즈와 재고는 원본 매장에서 확인해 주세요.",
     "source": "https://shop.tiktok.com/vn/pdp/giay-the-thao-unisex-speedcat-og-mau-do-thiet-ke-thoi-trang/1731788827132397174"
+  },
+  {
+    "id": "shoe-1729615375778613429",
+    "name": "NTK 클래식 블랙 페니 로퍼",
+    "price": 129000,
+    "colors": [
+      "블랙"
+    ],
+    "description": "광택이 있는 소가죽과 발등의 페니 스트랩이 특징인 클래식 로퍼입니다.",
+    "specs": [
+      "수입 소가죽",
+      "맥케이 제법",
+      "우드 파이버 소재 밑창"
+    ],
+    "chart": [
+      [
+        "38",
+        "23.5",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ],
+      [
+        "44",
+        "27.5",
+        "10.5–11"
+      ]
+    ],
+    "chartNote": "판매처가 공개한 실측표 중 38–44 사이즈의 치수입니다. 45 사이즈 실측은 확인되지 않았습니다.",
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6a16d07ed64948b9a260af6a7bf98377~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6a16d07ed64948b9a260af6a7bf98377~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/648ad22858e24410953187ed8d37f6bd~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/50d12ccee64f429889e4eb1a08206d43~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/36b55ea9d02f4edab256bf222f401c1f~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6a22fc7af181475f81efe0f2cf11c6dd~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/859fda4a4b964374909e4eeaf0ae0971~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/2672d11f377744be84ef087734db3633~tplv-o3syd03w52-resize-webp:800:533.webp"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/giay-da-nam-penny-loafer-den-size-38-44-bao-hanh-24-thang/1729615375778613429"
+  },
+  {
+    "id": "shoe-1732573844132758709",
+    "name": "NTK 블랙 페니 뮬",
+    "price": 129000,
+    "colors": [
+      "블랙"
+    ],
+    "description": "발등에는 페니 스트랩이 있고 뒤꿈치가 열린 소가죽 뮬입니다.",
+    "specs": [
+      "수입 소가죽",
+      "오픈 힐"
+    ],
+    "chart": [
+      [
+        "36",
+        "22"
+      ],
+      [
+        "37",
+        "22.5–23"
+      ],
+      [
+        "38",
+        "23.5"
+      ],
+      [
+        "39",
+        "24.5"
+      ],
+      [
+        "40",
+        "25"
+      ],
+      [
+        "41",
+        "25.5"
+      ],
+      [
+        "42",
+        "26.5"
+      ],
+      [
+        "43",
+        "27"
+      ],
+      [
+        "44",
+        "27.5"
+      ]
+    ],
+    "chartNote": "판매처의 참고 치수입니다. 뒤꿈치가 열린 형태입니다.",
+    "currency": "KRW",
+    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0928273a425046b3bda11e3629da7daf~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0928273a425046b3bda11e3629da7daf~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/cd4db4cb04234613a3d91c8ef3a7e507~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/4c66f0a6f23742f685eaf23ed68fc540~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7c4fd32c471c4d73b5c75dce0498f814~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8c5c6023248941d9b4160966184eee20~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3313b6a3d2e24a11a9264cc8556cd262~tplv-aphluv4xwc-resize-webp:800:800.webp"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/giay-da-bo-moca-penny-mau-den-chat-lieu-da-bo-chinh-hang-de-mix-trang/1732573844132758709"
+  },
+  {
+    "id": "shoe-1731836349104555351",
+    "name": "FTT F905 펀칭 가죽 슬립온",
+    "price": 209000,
+    "colors": [
+      "블랙",
+      "크림"
+    ],
+    "description": "미세한 펀칭을 넣은 소가죽 갑피에 흰색 고무 밑창을 매치한 슬립온입니다.",
+    "specs": [
+      "펀칭 소가죽 갑피",
+      "고무 밑창"
+    ],
+    "chart": [
+      [
+        "36",
+        "22.5",
+        "8.5"
+      ],
+      [
+        "37",
+        "23",
+        "8.5–9"
+      ],
+      [
+        "38",
+        "23.5",
+        "9"
+      ],
+      [
+        "39",
+        "24.5",
+        "9.5"
+      ],
+      [
+        "40",
+        "25",
+        "9.5–10"
+      ],
+      [
+        "41",
+        "25.5",
+        "10"
+      ],
+      [
+        "42",
+        "26",
+        "10–10.5"
+      ],
+      [
+        "43",
+        "27",
+        "10.5"
+      ],
+      [
+        "44",
+        "27.5",
+        "10.5–11"
+      ]
+    ],
+    "chartNote": "판매처는 평소 착용하는 사이즈를 선택할 것을 권장합니다.",
+    "currency": "KRW",
+    "image": "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8ac8d1079b154590bee3a107017f5c7b~tplv-o3syd03w52-resize-webp:800:800.webp",
+    "images": [
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/8ac8d1079b154590bee3a107017f5c7b~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/12cef9e152134f9590bb2ccb6962c401~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/4aebd09f753a40a7ae56da0f330daf02~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/543c5a1ebbc1405ea7653352d58c0a32~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/6f44f565a5dc4a35b01f3dd37fe81a03~tplv-o3syd03w52-resize-webp:800:800.webp",
+      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/a998e1e41f9c4cd8a2e2bb7099e0ba31~tplv-o3syd03w52-resize-webp:800:800.webp"
+    ],
+    "category": "shoes",
+    "imported": true,
+    "chartHeaders": [
+      "사이즈",
+      "발길이 (cm)",
+      "발볼 (cm)"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/giay-slip-on-nam-da-bo-ftt-leather-sieu-nhe-thanh-lich/1731836349104555351"
   }
 ];
