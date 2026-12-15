@@ -5,3 +5,5 @@
 .size-table-wrap{overflow-x:auto}.size-table{border-collapse:collapse;width:100%;text-align:center;font-size:14px}.size-table th,.size-table td{border:1px solid #dce2e0;padding:10px}.size-table th{background:#edf2ef}.size-note{color:#555;font-size:13px;line-height:1.6}
 
 .hero-copy{background:#e9eeeb;text-align:center;padding:70px 20px;color:#1b3328}.hero-copy p{letter-spacing:.18em;font-size:12px}.hero-copy h1{font-size:clamp(28px,5vw,52px);margin:16px 0 24px}.hero-copy a{display:inline-block;border-bottom:1px solid;padding:8px}.categories:has(.category:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr));max-width:500px;margin:auto}
+
+.detail-images{margin-top:40px;border-top:1px solid #e1e7e4;padding-top:28px}.detail-images h2{font-size:22px;margin-bottom:8px}.detail-image-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.detail-image-grid figure{margin:0;background:#f6f8f7}.detail-image-grid img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}.detail-image-grid figcaption{padding:8px 10px;color:#667;font-size:12px}@media(max-width:700px){.detail-image-grid{grid-template-columns:1fr}}

@@ -1880,7 +1880,12 @@ window.IMPORTED_PRODUCTS = [
     "currency": "KRW",
     "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/eb93d3f33d9340d6861c464fd8052364~tplv-aphluv4xwc-resize-webp:800:800.webp",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/eb93d3f33d9340d6861c464fd8052364~tplv-aphluv4xwc-resize-webp:800:800.webp"
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/eb93d3f33d9340d6861c464fd8052364~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ccd27fce792e437d85018768e5f5dc21~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dda3d74727f34236abd0ded40764286a~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ce615c10cb02444daa9bf2841740cc21~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6b7cbd2f059f49d189063ce55ea8b908~tplv-aphluv4xwc-resize-webp:800:800.webp",
+      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b5ff5682d1734ec7abeaffe93fcfe2a4~tplv-aphluv4xwc-resize-webp:800:800.webp"
     ],
     "colors": [
       "블랙",
