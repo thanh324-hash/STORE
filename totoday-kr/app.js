@@ -128,7 +128,7 @@ function renderImportedProduct(p) {
           <button type="button" disabled>상품 정보 확인 중</button>
         </div>
       </div>
-      <details class="product-panel detail-images"${desktopOpen}>
+      ${p.images.length > 1 ? `<details class="product-panel detail-images">
         <summary>상품 상세 이미지 (${p.images.length})</summary>
         <div class="panel-content">
           <p class="size-note">판매처에서 제공한 상세 사진입니다.</p>
@@ -136,7 +136,7 @@ function renderImportedProduct(p) {
             ${p.images.map((image, i) => `<figure><img src="${image}" alt="${p.name} 상세 이미지 ${i + 1}" loading="lazy"><figcaption>${i + 1} / ${p.images.length}</figcaption></figure>`).join('')}
           </div>
         </div>
-      </details>
+      </details>` : ''}
     </section>`;
 
   const videoPlayer = app.querySelector('.product-video video');

@@ -2539,22 +2539,25 @@ window.IMPORTED_PRODUCTS = [
     "originalName": "Giày da nam sneaker thể thao FTT Leather",
     "price": 50000,
     "currency": "KRW",
-    "image": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80bfefd20e11432799adbbf3cfd3001e~tplv-aphluv4xwc-resize-webp:800:800.webp",
+    "image": "assets/imported/ftt-gtf001bl-1.webp",
     "images": [
-      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/80bfefd20e11432799adbbf3cfd3001e~tplv-aphluv4xwc-resize-webp:800:800.webp"
+      "assets/imported/ftt-gtf001bl-1.webp",
+      "assets/imported/ftt-gtf001bl-2.webp",
+      "assets/imported/ftt-gtf001bl-3.webp",
+      "assets/imported/ftt-gtf001bl-4.webp",
+      "assets/imported/ftt-gtf001bl-5.webp"
     ],
     "colors": [
-      "블랙",
-      "화이트",
-      "브라운"
+      "블랙"
     ],
     "category": "shoes",
     "imported": true,
-    "description": "TikTok Shop에서 확인한 트렌드 남녀공용 신발입니다. 데일리 착화와 캐주얼 코디에 맞는 디자인으로 소개된 상품입니다.",
+    "description": "블랙 송아지 가죽에 모노그램 패턴과 화이트 스니커즈 밑창을 더한 남성 로우컷 모델입니다.",
     "specs": [
-      "남녀공용 데일리 슈즈",
-      "논슬립 고무 아웃솔",
-      "판매처 옵션 기준 사이즈"
+      "모델 GTF001BL",
+      "송아지 가죽 갑피",
+      "화이트 스니커즈 밑창",
+      "제조사 표기 사이즈 39–43"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/1731787178365389722"
   },
