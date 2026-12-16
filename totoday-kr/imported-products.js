@@ -4822,5 +4822,44 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/1738170015843976563",
     "video": "assets/imported/watches/1738170015843976563/product.mp4",
     "hasSourceVideo": true
+  },
+  {
+    "id": "watch-1738346997889598702",
+    "name": "MUKUO 레이싱 휠 야광 시계",
+    "originalName": "Đồng hồ đeo tay chủ đề bánh xe đua, mặt số thiết kế khoét lỗi hình bánh xe, kim cực kỳ nổi bật, vạch dạ quang, chống nước và bền bỉ, phù hợp cho thể thao, xe máy và đi chơi hằng ngày, là sự kết hợp giữa tốc độ và phong cách dành riêng cho nam giới.",
+    "price": 79000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738346997889598702/07.webp",
+    "images": [
+      "assets/imported/watches/1738346997889598702/07.webp",
+      "assets/imported/watches/1738346997889598702/01-ko.png",
+      "assets/imported/watches/1738346997889598702/02-ko.png",
+      "assets/imported/watches/1738346997889598702/03.webp",
+      "assets/imported/watches/1738346997889598702/04.webp",
+      "assets/imported/watches/1738346997889598702/05.webp",
+      "assets/imported/watches/1738346997889598702/06.webp",
+      "assets/imported/watches/1738346997889598702/08.webp",
+      "assets/imported/watches/1738346997889598702/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738346997889598702/11.webp",
+      "assets/imported/watches/1738346997889598702/12.webp",
+      "assets/imported/watches/1738346997889598702/13.webp",
+      "assets/imported/watches/1738346997889598702/14.webp",
+      "assets/imported/watches/1738346997889598702/15.webp"
+    ],
+    "colors": [
+      "블랙/레드",
+      "블랙/오렌지"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "레이싱 휠을 닮은 오픈워크 다이얼과 블랙 스트랩을 조합한 남성 손목시계입니다. 빨간색 또는 주황색 포인트가 있으며, 판매처 사진은 회전 휠 디자인과 야광 다이얼을 안내합니다. 시계 착용 사진과 선물 상자 구성을 함께 확인할 수 있습니다.",
+    "specs": [
+      "레이싱 휠 다이얼",
+      "야광 표시",
+      "레드·오렌지 포인트"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738346997889598702"
   }
 ];
