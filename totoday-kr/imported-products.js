@@ -4528,5 +4528,299 @@ window.IMPORTED_PRODUCTS = [
     "category": "watches",
     "imported": true,
     "source": "https://shop.tiktok.com/vn/pdp/1738885732991665937"
+  },
+  {
+    "id": "watch-1738900247642211399",
+    "name": "쿼츠 시계와 주얼리 4종 세트",
+    "originalName": "Bộ đồng hồ đeo tay & trang sức nam 4 món, đồng hồ thạch anh phong cách tối giản thời thượng kèm phụ kiện phù hợp, lý tưởng cho việc đi lại hằng ngày và giải trí thoải mái",
+    "price": 69000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738900247642211399/01.webp",
+    "images": [
+      "assets/imported/watches/1738900247642211399/01.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738900247642211399/02.webp",
+      "assets/imported/watches/1738900247642211399/03.webp",
+      "assets/imported/watches/1738900247642211399/04.webp",
+      "assets/imported/watches/1738900247642211399/05.webp",
+      "assets/imported/watches/1738900247642211399/06.webp",
+      "assets/imported/watches/1738900247642211399/07.webp",
+      "assets/imported/watches/1738900247642211399/08.webp",
+      "assets/imported/watches/1738900247642211399/09.webp",
+      "assets/imported/watches/1738900247642211399/10.webp",
+      "assets/imported/watches/1738900247642211399/11.webp",
+      "assets/imported/watches/1738900247642211399/12.webp",
+      "assets/imported/watches/1738900247642211399/13.webp",
+      "assets/imported/watches/1738900247642211399/14.webp",
+      "assets/imported/watches/1738900247642211399/15.webp",
+      "assets/imported/watches/1738900247642211399/16.webp",
+      "assets/imported/watches/1738900247642211399/17.webp",
+      "assets/imported/watches/1738900247642211399/18.webp"
+    ],
+    "colors": [
+      "골드/블루",
+      "골드/골드",
+      "실버/블루",
+      "실버/화이트"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "데일리 스타일에 맞춘 남성용 쿼츠 시계와 주얼리 4종 세트입니다. 구성품은 합금 시계, 팔찌, 반지, 목걸이 각 1개입니다.\n\n판매처 기준 시계 둘레는 22 cm, 팔찌 둘레는 20 cm, 반지 지름은 2 cm입니다. 목걸이 길이는 60 cm이며 펜던트 크기는 5.3 × 1.7 cm입니다. 수작업 측정과 화면 설정에 따라 치수와 색상이 조금 다를 수 있습니다.",
+    "specs": [
+      "합금 소재",
+      "시계 둘레 22 cm · 팔찌 둘레 20 cm",
+      "반지 지름 2 cm · 목걸이 길이 60 cm",
+      "시계·팔찌·반지·목걸이 각 1개"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738900247642211399"
+  },
+  {
+    "id": "watch-1738345283105948801",
+    "name": "트라이앵글 실리콘 쿼츠 시계",
+    "originalName": "Đồng hồ đeo tay đá quartz kết hợp silicone với thiết kế hình tam giác mới, phù hợp cho các hoạt động ngoài trời và thể thao, đồng thời cũng có thể là món quà phong cách dành cho học sinh, nam giới và nữ trong mùa lễ hội.",
+    "price": 74000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738345283105948801/01.webp",
+    "images": [
+      "assets/imported/watches/1738345283105948801/01.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738345283105948801/02.webp",
+      "assets/imported/watches/1738345283105948801/03.webp",
+      "assets/imported/watches/1738345283105948801/04.webp",
+      "assets/imported/watches/1738345283105948801/05.webp",
+      "assets/imported/watches/1738345283105948801/06.webp",
+      "assets/imported/watches/1738345283105948801/07.webp",
+      "assets/imported/watches/1738345283105948801/08.webp",
+      "assets/imported/watches/1738345283105948801/09.webp",
+      "assets/imported/watches/1738345283105948801/10.webp",
+      "assets/imported/watches/1738345283105948801/11.webp",
+      "assets/imported/watches/1738345283105948801/12.webp"
+    ],
+    "colors": [
+      "네이비/로즈골드",
+      "블랙/로즈골드",
+      "블랙/실버"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "삼각형 케이스와 실리콘 스트랩을 조합한 남녀공용 쿼츠 시계입니다. 블루와 블랙 계열의 스트랩에 로즈골드 또는 실버 컬러 포인트가 들어간 디자인입니다. 사진 속 진열용 상자는 일부 옵션에 포함되지 않는다고 안내되어 있습니다.",
+    "specs": [
+      "삼각형 케이스",
+      "쿼츠 무브먼트",
+      "실리콘 스트랩"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738345283105948801"
+  },
+  {
+    "id": "watch-1738025289910486387",
+    "name": "CS054 스마일 투명 토노 쿼츠 시계",
+    "originalName": "Đồng hồ thạch anh unisex hình thùng, vỏ trong suốt, dây silicone, đồng hồ đeo tay thời trang",
+    "price": 69000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738025289910486387/03.webp",
+    "images": [
+      "assets/imported/watches/1738025289910486387/03.webp",
+      "assets/imported/watches/1738025289910486387/02.webp",
+      "assets/imported/watches/1738025289910486387/04.webp",
+      "assets/imported/watches/1738025289910486387/05.webp",
+      "assets/imported/watches/1738025289910486387/06.webp",
+      "assets/imported/watches/1738025289910486387/07.webp",
+      "assets/imported/watches/1738025289910486387/08.webp",
+      "assets/imported/watches/1738025289910486387/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738025289910486387/10.webp",
+      "assets/imported/watches/1738025289910486387/11.webp",
+      "assets/imported/watches/1738025289910486387/12.webp",
+      "assets/imported/watches/1738025289910486387/13.webp",
+      "assets/imported/watches/1738025289910486387/14.webp",
+      "assets/imported/watches/1738025289910486387/15.webp",
+      "assets/imported/watches/1738025289910486387/16.webp",
+      "assets/imported/watches/1738025289910486387/17.webp"
+    ],
+    "colors": [
+      "화이트",
+      "블랙",
+      "레드",
+      "옐로",
+      "블루",
+      "라이트 블루",
+      "그린",
+      "브라운"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "스마일 그래픽 다이얼에 투명한 토노형 케이스를 조합한 남녀공용 CS054 쿼츠 시계입니다. 판매처 표기 다이얼 크기는 48 mm, 두께는 17 mm입니다.\n\n플라스틱 글라스, 부드러운 실리콘 스트랩과 스테인리스 금속 버클을 사용합니다. 판매처 표기 30 m 방수는 일상에서 물이 튀는 상황에 해당합니다. 원판매처는 대량 주문 시 로고 맞춤 옵션을 안내합니다.",
+    "specs": [
+      "모델 CS054 · 쿼츠 무브먼트",
+      "다이얼 크기 48 mm · 두께 17 mm",
+      "실리콘 스트랩 · 스테인리스 금속 버클",
+      "판매처 표기 생활 방수 30 m"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-thach-anh-unisex-vo-trong-suot-day-silicone-chong-nuoc-30m/1738025289910486387",
+    "video": "assets/imported/watches/1738025289910486387/product.mp4",
+    "hasSourceVideo": true
+  },
+  {
+    "id": "watch-1732223386492831690",
+    "name": "글로브 디스플레이 펑크 오버사이즈 시계",
+    "originalName": "Đồng Hồ Thạch Anh Cho Nam, Với Màn Hình Quả Cầu Hướng Dẫn, Thiết Kế Punk Hình Dạng Độc Đáo, Kích Thước Quá Khổ, Thích Hợp Cho Thời Trang Đường Phố, Được Trình Bày Trong Hộp Quà Sành Điệu.",
+    "price": 90000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1732223386492831690/01.webp",
+    "images": [
+      "assets/imported/watches/1732223386492831690/01.webp",
+      "assets/imported/watches/1732223386492831690/02.webp",
+      "assets/imported/watches/1732223386492831690/03.webp",
+      "assets/imported/watches/1732223386492831690/04.webp",
+      "assets/imported/watches/1732223386492831690/05.webp",
+      "assets/imported/watches/1732223386492831690/06.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1732223386492831690/07.webp",
+      "assets/imported/watches/1732223386492831690/08.webp",
+      "assets/imported/watches/1732223386492831690/09.webp",
+      "assets/imported/watches/1732223386492831690/10.webp",
+      "assets/imported/watches/1732223386492831690/11.webp"
+    ],
+    "colors": [
+      "블랙/골드",
+      "블루/골드",
+      "골드"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "입체적인 글로브 디스플레이를 배치한 남성용 펑크 스타일 쿼츠 시계입니다. 골드톤 링크 스트랩과 큰 다이얼이 특징이며, 판매처는 선물 상자를 함께 소개합니다.\n\n판매처 이미지의 표기 규격은 다이얼 55 × 52 mm, 두께 22 mm, 스트랩 너비 31 mm, 길이 320 mm, 무게 약 286 g입니다.",
+    "specs": [
+      "쿼츠 무브먼트",
+      "다이얼 55 × 52 mm · 두께 22 mm",
+      "스트랩 너비 31 mm · 길이 320 mm",
+      "판매처 표기 무게 약 286 g"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-thach-anh-nam-thiet-ke-punk-doc-dao-hop-qua-sang-trong/1732223386492831690"
+  },
+  {
+    "id": "watch-1736619709305751277",
+    "name": "고딕 와이어 프레임 비정형 시계",
+    "originalName": "Đồng hồ đeo tay nam tối giản độc đáo với thiết kế mặt số bất quy tắc, phong cách thời trang thường ngày, punk đường phố, gothic, Y2K, màu đen – quà tặng cho nam giới",
+    "price": 76000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1736619709305751277/01.webp",
+    "images": [
+      "assets/imported/watches/1736619709305751277/01.webp",
+      "assets/imported/watches/1736619709305751277/02.webp",
+      "assets/imported/watches/1736619709305751277/03.webp",
+      "assets/imported/watches/1736619709305751277/04.webp",
+      "assets/imported/watches/1736619709305751277/05.webp",
+      "assets/imported/watches/1736619709305751277/06.webp",
+      "assets/imported/watches/1736619709305751277/07.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1736619709305751277/08.webp",
+      "assets/imported/watches/1736619709305751277/09.webp",
+      "assets/imported/watches/1736619709305751277/10.webp",
+      "assets/imported/watches/1736619709305751277/11.webp",
+      "assets/imported/watches/1736619709305751277/12.webp",
+      "assets/imported/watches/1736619709305751277/13.webp",
+      "assets/imported/watches/1736619709305751277/14.webp",
+      "assets/imported/watches/1736619709305751277/15.webp",
+      "assets/imported/watches/1736619709305751277/16.webp"
+    ],
+    "colors": [
+      "레드",
+      "블랙",
+      "실버",
+      "그린",
+      "블루"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "와이어를 감은 듯한 입체 베젤과 불규칙한 형태의 다이얼을 갖춘 Y2K 스타일 손목시계입니다. 구성품은 시계 1개입니다. 판매처 기준 다이얼 너비는 37 mm, 케이스 두께는 11 mm, 스트랩 너비는 18 mm입니다. 시계의 전체 길이는 24 cm이고 무게는 125 g입니다.",
+    "specs": [
+      "다이얼 너비 37 mm · 두께 11 mm",
+      "스트랩 너비 18 mm · 제품 길이 24 cm",
+      "판매처 표기 무게 125 g",
+      "시계 1개"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1736619709305751277"
+  },
+  {
+    "id": "watch-1730970812241382321",
+    "name": "K3 스톤 세팅 시계·팔찌·반지 세트",
+    "originalName": "(COMBO 4) Combo đồng hồ đính đá 3 kim và lắc tay, tặng kèm 2 nhẫn hột chủ mã K3, mẫu nam cao cấp full đá mois",
+    "price": 89000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1730970812241382321/01.webp",
+    "images": [
+      "assets/imported/watches/1730970812241382321/01.webp",
+      "assets/imported/watches/1730970812241382321/02.webp",
+      "assets/imported/watches/1730970812241382321/03.webp",
+      "assets/imported/watches/1730970812241382321/04.webp",
+      "assets/imported/watches/1730970812241382321/05.webp",
+      "assets/imported/watches/1730970812241382321/06.webp",
+      "assets/imported/watches/1730970812241382321/07.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1730970812241382321/08.webp"
+    ],
+    "colors": [
+      "실버"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "큐빅 지르코니아 장식 시계와 V2 팔찌, 스톤 장식 반지 두 개를 구성으로 소개한 K3 세트입니다. 판매처는 변색을 줄이기 위한 티타늄 코팅과 시·분·초 및 날짜 표시를 안내합니다.\n\n다이얼 지름은 40 mm, 시계 스트랩 길이는 20 cm, 너비는 20 mm입니다. 팔찌는 프리사이즈, 반지는 판매처 표기 8–9호입니다. 일상 생활 방수 및 보증 24개월, 초기 불량 시 7일 내 교환은 원판매처 안내입니다.",
+    "specs": [
+      "큐빅 지르코니아 장식",
+      "다이얼 40 mm · 스트랩 길이 20 cm · 너비 20 mm",
+      "시간 및 날짜 표시",
+      "팔찌 프리사이즈 · 반지 판매처 표기 8–9호"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/set-dong-ho-dinh-da-lac-tay-nhan-ma-k3-1-titan-ben-mau/1730970812241382321",
+    "video": "assets/imported/watches/1730970812241382321/product.mp4",
+    "hasSourceVideo": true
+  },
+  {
+    "id": "watch-1738170015843976563",
+    "name": "매화 양각 커프 브레이슬릿 시계",
+    "originalName": "[Đồng hồ cổ điển unisex] Đồng hồ nam phong cách retro với dây đeo dạng vòng bạc, hoa mận 3D, men màu đỏ | Phong cách biker Gothic, kiểu cuff (măng sét) | Phù hợp với đường cong nhỏ gọn, thoải mái, khóa bấm ẩn | Màu tối",
+    "price": 89000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738170015843976563/09.webp",
+    "images": [
+      "assets/imported/watches/1738170015843976563/09.webp",
+      "assets/imported/watches/1738170015843976563/01.webp",
+      "assets/imported/watches/1738170015843976563/02.webp",
+      "assets/imported/watches/1738170015843976563/03.webp",
+      "assets/imported/watches/1738170015843976563/04.webp",
+      "assets/imported/watches/1738170015843976563/05.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738170015843976563/06.webp",
+      "assets/imported/watches/1738170015843976563/07.webp",
+      "assets/imported/watches/1738170015843976563/08.webp",
+      "assets/imported/watches/1738170015843976563/09.webp",
+      "assets/imported/watches/1738170015843976563/10.webp",
+      "assets/imported/watches/1738170015843976563/11.webp",
+      "assets/imported/watches/1738170015843976563/12.webp",
+      "assets/imported/watches/1738170015843976563/13.webp",
+      "assets/imported/watches/1738170015843976563/14.webp"
+    ],
+    "colors": [
+      "앤티크 실버/레드"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "빈티지 실버 마감의 합금 브레이슬릿에 매화 양각과 붉은 에나멜을 더한 커프형 남녀공용 시계입니다. 폭 약 25 mm의 케이스에 작은 시·분 표시 창과 쿼츠 무브먼트를 넣었습니다.\n\n손목 곡선을 따르는 얇은 구조에 더블 푸시 방식의 숨김형 스틸 버터플라이 버클을 적용했습니다. 원판매처는 손 씻을 때 튀는 물이나 가벼운 비를 기준으로 생활 방수를 안내합니다.",
+    "specs": [
+      "정밀 쿼츠 무브먼트",
+      "케이스 폭 약 25 mm",
+      "숨김형 스틸 버터플라이 버클",
+      "빈티지 실버 마감 · 레드 에나멜"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738170015843976563",
+    "video": "assets/imported/watches/1738170015843976563/product.mp4",
+    "hasSourceVideo": true
   }
 ];
