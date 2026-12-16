@@ -3787,6 +3787,123 @@ window.IMPORTED_PRODUCTS = [
     "video": "media/shoes/t167-ko.mp4"
   },
   {
+    "id": "watch-1734309892235363909",
+    "name": "VARSETI 오픈하트 오토매틱 메탈 시계",
+    "originalName": "VARSETI 오픈하트 오토매틱 메탈 시계",
+    "price": 90000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1734309892235363909/06.webp",
+    "images": [
+      "assets/imported/watches/1734309892235363909/06.webp",
+      "assets/imported/watches/1734309892235363909/04.webp",
+      "assets/imported/watches/1734309892235363909/05.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1734309892235363909/01.webp",
+      "assets/imported/watches/1734309892235363909/02.webp",
+      "assets/imported/watches/1734309892235363909/03.webp",
+      "assets/imported/watches/1734309892235363909/07.webp",
+      "assets/imported/watches/1734309892235363909/08.webp",
+      "assets/imported/watches/1734309892235363909/09.webp"
+    ],
+    "colors": [
+      "브라운/로즈골드",
+      "블랙",
+      "블루",
+      "레드/메탈"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "다이얼 한쪽에서 무브먼트의 움직임을 볼 수 있는 오픈하트 메탈 시계입니다. 케이스와 브레이슬릿이 한 줄로 이어지는 디자인으로, 모델별로 다이얼 색상과 스톤 장식이 다릅니다.\n\n정지한 시계를 다시 사용할 때는 용두를 밀어 넣은 상태에서 시계 방향으로 약 15~20회 돌리도록 판매처가 안내합니다. 시간 설정 후에는 용두를 다시 밀어 넣으세요. 생활 방수 3 ATM으로 안내되며 샤워와 수영은 피하세요.",
+    "specs": [
+      "오토매틱 무브먼트 · 수동 감기 가능",
+      "판매처 표기 케이스 지름 40 mm · 두께 약 7 mm",
+      "316L 스테인리스 스틸 · 미네랄 글라스",
+      "브레이슬릿 길이 22 cm · 무게 약 200 g",
+      "판매처 표기 생활 방수 3 ATM"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1734309892235363909"
+  },
+  {
+    "id": "watch-1729625530963364323",
+    "name": "B2521 컷 글라스 메탈 시계",
+    "originalName": "B2521 컷 글라스 메탈 시계",
+    "price": 84000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1729625530963364323/04.webp",
+    "images": [
+      "assets/imported/watches/1729625530963364323/04.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1729625530963364323/03.webp",
+      "assets/imported/watches/1729625530963364323/05.webp",
+      "assets/imported/watches/1729625530963364323/06.webp",
+      "assets/imported/watches/1729625530963364323/07.webp",
+      "assets/imported/watches/1729625530963364323/08.webp"
+    ],
+    "colors": [
+      "블루",
+      "브라운",
+      "그린",
+      "블랙",
+      "화이트",
+      "레드",
+      "골드"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "빛을 받는 각도에 따라 반짝이는 다면 컷 글라스와 기하학적인 메탈 링크가 특징인 쿼츠 시계입니다. 판매처 사진의 다이얼 표기와 선물 상자 디자인은 옵션에 따라 다릅니다.\n\n판매처는 날짜 조정 시 용두를 한 칸, 시간 조정 시 두 칸 당긴 뒤 설정이 끝나면 용두를 밀어 넣도록 안내합니다. 물기가 있는 상태에서는 용두를 조작하지 말고 부드러운 마른 천으로 닦아 주세요.",
+    "specs": [
+      "쿼츠 무브먼트",
+      "다이얼 지름 42 mm · 브레이슬릿 너비 22 mm",
+      "스테인리스 스틸 케이스 · 컷 형태 미네랄 글라스",
+      "요일·날짜 표시 · 판매처 표기 생활 방수 3 ATM"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1729625530963364323",
+    "video": "assets/imported/watches/1729625530963364323/product.mp4",
+    "hasSourceVideo": true
+  },
+  {
+    "id": "watch-1733307204874503881",
+    "name": "Mmassati N562 그라데이션 다이얼 메탈 시계",
+    "originalName": "Mmassati N562 그라데이션 다이얼 메탈 시계",
+    "price": 79000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1733307204874503881/06.webp",
+    "images": [
+      "assets/imported/watches/1733307204874503881/06.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1733307204874503881/01.webp",
+      "assets/imported/watches/1733307204874503881/02.webp",
+      "assets/imported/watches/1733307204874503881/03.webp",
+      "assets/imported/watches/1733307204874503881/04.webp",
+      "assets/imported/watches/1733307204874503881/05.webp",
+      "assets/imported/watches/1733307204874503881/07.webp",
+      "assets/imported/watches/1733307204874503881/08.webp",
+      "assets/imported/watches/1733307204874503881/09.webp"
+    ],
+    "colors": [
+      "그린",
+      "블루",
+      "브라운",
+      "블랙",
+      "그레이",
+      "레드",
+      "화이트"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "안쪽에서 바깥쪽으로 색이 짙어지는 다이얼에 로마 숫자와 스톤 인덱스를 배치한 메탈 시계입니다. 요일과 날짜는 다이얼의 창으로 확인할 수 있습니다.\n\n용두를 한 칸 당기면 날짜와 요일을, 두 칸 당기면 시간을 맞출 수 있습니다. 판매처는 21:00~03:00에 달력 조정을 피하고 09:00~12:00에 조정하도록 안내합니다. 물이 튀거나 가벼운 비를 맞은 뒤에는 물기를 닦고 샤워·수영 시에는 착용을 피하세요.",
+    "specs": [
+      "쿼츠 무브먼트 · 요일과 날짜 표시",
+      "케이스 지름 40 mm · 미네랄 글라스",
+      "316L 스테인리스 스틸 케이스 · 접이식 메탈 브레이슬릿",
+      "판매처 표기 생활 방수 3 ATM"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1733307204874503881"
+  },
+  {
     "id": "watch-1733062010505299004",
     "name": "CHAXIGO CA-489 디스크 다이얼 메시 쿼츠 시계",
     "originalName": "Đồng hồ thạch anh CHAXIGO CA-489 dây lưới thép không gỉ",
