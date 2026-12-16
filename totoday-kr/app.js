@@ -8,6 +8,7 @@ const departments = [
   { id: 'men-jackets', name: '남성 재킷', cover: 'maillard-jacket' },
   { id: 'unisex', name: '유니섹스', cover: 'unisex-1738404036592961256' },
   { id: 'shoes', name: '신발·샌들', cover: 'shoe-1731100053224720889' },
+  { id: 'watches', name: '손목시계', cover: 'watch-1733062010505299004' },
 ];
 
 function home() {
@@ -71,9 +72,11 @@ function home() {
       </section>
     </div>`;
 }
-function catalog(filter='all',page=1){let items=filter.startsWith('search:')?products.filter(p=>(p.name+' '+p.originalName).toLowerCase().includes(decodeURIComponent(filter.slice(7)).toLowerCase())):products.filter(p=>filter==='all'||p.category===filter);let pages=Math.max(1,Math.ceil(items.length/40));page=Math.max(1,Math.min(pages,Number(page)||1));app.innerHTML=`<section class="wrap"><h1>${filter === "men-jackets" ? "남성 재킷" : filter === "unisex" ? "유니섹스" : filter === "shoes" ? "신발·샌들" : "전체 상품"}</h1><p>${items.length.toLocaleString()}개 상품 · 가격과 재고는 원본 매장에서 확인해 주세요.</p><div class="grid">${cards(items.slice((page-1)*40,page*40))}</div><p style="text-align:center;padding:30px">${page>1?`<a href="#catalog/${filter}/${page-1}">← 이전</a>`:''} &nbsp; ${page} / ${pages} &nbsp; ${page<pages?`<a href="#catalog/${filter}/${page+1}">다음 →</a>`:''}</p></section>`}
+function catalog(filter='all',page=1){let items=filter.startsWith('search:')?products.filter(p=>(p.name+' '+p.originalName).toLowerCase().includes(decodeURIComponent(filter.slice(7)).toLowerCase())):products.filter(p=>filter==='all'||p.category===filter);let pages=Math.max(1,Math.ceil(items.length/40));page=Math.max(1,Math.min(pages,Number(page)||1));app.innerHTML=`<section class="wrap"><h1>${departments.find(({ id }) => id === filter)?.name || '전체 상품'}</h1><p>${items.length.toLocaleString()}개 상품 · 가격과 재고는 원본 매장에서 확인해 주세요.</p><div class="grid">${cards(items.slice((page-1)*40,page*40))}</div><p style="text-align:center;padding:30px">${page>1?`<a href="#catalog/${filter}/${page-1}">← 이전</a>`:''} &nbsp; ${page} / ${pages} &nbsp; ${page<pages?`<a href="#catalog/${filter}/${page+1}">다음 →</a>`:''}</p></section>`}
 function renderImportedProduct(p) {
-  const initialPhoto = Math.max(0, p.images.indexOf(p.image));
+  const detailImages = p.detailImages || p.images;
+  const photos = [...new Set([...p.images, ...detailImages])];
+  const initialPhoto = Math.max(0, photos.indexOf(p.image));
   const desktopOpen = matchMedia('(max-width: 700px)').matches ? '' : ' open';
   const chart = p.chart ? `
     <details class="product-panel"${desktopOpen}>
@@ -104,14 +107,14 @@ function renderImportedProduct(p) {
         <div class="product-media">
           <div class="photo-frame">
             <img id="main-photo" src="${p.image}" alt="${p.name} 사진 ${initialPhoto + 1}">
-            ${p.images.length > 1 ? `
+            ${photos.length > 1 ? `
               <button type="button" class="photo-step photo-prev" aria-label="이전 사진">‹</button>
               <button type="button" class="photo-step photo-next" aria-label="다음 사진">›</button>
-              <span class="photo-count" aria-live="polite">${initialPhoto + 1} / ${p.images.length}</span>` : ''}
+              <span class="photo-count" aria-live="polite">${initialPhoto + 1} / ${photos.length}</span>` : ''}
           </div>
-          ${p.images.length > 1 ? `
+          ${photos.length > 1 ? `
             <div class="gallery" role="group" aria-label="상품 사진">
-              ${p.images.map((image, i) => `<button type="button" data-image="${i}" aria-label="상품 사진 ${i + 1}" aria-pressed="${i === initialPhoto}"><img src="${image}" alt="" loading="lazy"></button>`).join('')}
+              ${photos.map((image, i) => `<button type="button" data-image="${i}" aria-label="상품 사진 ${i + 1}" aria-pressed="${i === initialPhoto}"><img src="${image}" alt="" loading="lazy"></button>`).join('')}
             </div>` : ''}
           ${p.imageNote ? `<p class="size-note">${p.imageNote}</p>` : ''}
         </div>
@@ -123,17 +126,17 @@ function renderImportedProduct(p) {
           ${video}
           ${p.specs ? `<h3>상품 사양</h3><ul>${p.specs.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
           <h3>상품 안내</h3>
-          <p>${p.description || '사진과 상품명은 제공된 자료를 바탕으로 작성되었습니다. 상세 정보는 확인 후 안내해 드립니다.'}</p>
+          <p class="product-description">${p.description || '사진과 상품명은 제공된 자료를 바탕으로 작성되었습니다. 상세 정보는 확인 후 안내해 드립니다.'}</p>
           <p class="warning">${p.chart ? '상세 소재와 재고는 확인 중입니다.' : '사이즈, 소재 상세 및 재고 확인 중입니다.'} 현재 주문과 결제는 지원하지 않습니다.</p>
           <button type="button" disabled>상품 정보 확인 중</button>
         </div>
       </div>
-      ${p.images.length > 1 ? `<details class="product-panel detail-images">
-        <summary>상품 상세 이미지 (${p.images.length})</summary>
+      ${detailImages.length > 1 ? `<details class="product-panel detail-images">
+        <summary>상품 상세 이미지 (${detailImages.length})</summary>
         <div class="panel-content">
           <p class="size-note">판매처에서 제공한 상세 사진입니다.</p>
           <div class="detail-image-grid">
-            ${p.images.map((image, i) => `<figure><img src="${image}" alt="${p.name} 상세 이미지 ${i + 1}" loading="lazy"><figcaption>${i + 1} / ${p.images.length}</figcaption></figure>`).join('')}
+            ${detailImages.map((image, i) => `<figure><img src="${image}" alt="${p.name} 상세 이미지 ${i + 1}" loading="lazy"><figcaption>${i + 1} / ${detailImages.length}</figcaption></figure>`).join('')}
           </div>
         </div>
       </details>` : ''}
@@ -159,7 +162,7 @@ function renderImportedProduct(p) {
     current = (index + thumbnails.length) % thumbnails.length;
     const selected = thumbnails[current];
     selected.setAttribute('aria-pressed', 'true');
-    photo.src = p.images[current];
+    photo.src = photos[current];
     photo.alt = `${p.name} 사진 ${current + 1}`;
     count.textContent = `${current + 1} / ${thumbnails.length}`;
     const thumbnail = selected.getBoundingClientRect();

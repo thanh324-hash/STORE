@@ -427,7 +427,7 @@
 }
 
 .home-departments {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .home-department {
@@ -504,10 +504,14 @@
   outline-offset: -3px;
 }
 
+.product-description {
+  white-space: pre-line;
+}
+
 @media (max-width: 700px) {
   .site-nav {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 0;
     padding: 0 4px;
   }

@@ -3785,5 +3785,51 @@ window.IMPORTED_PRODUCTS = [
     "source": "https://shop.tiktok.com/vn/pdp/giay-cao-nam-t-tra-t167-den-soc-sieu-nhe-chong-doc/1730974363336608249",
     "hasSourceVideo": true,
     "video": "media/shoes/t167-ko.mp4"
+  },
+  {
+    "id": "watch-1733062010505299004",
+    "name": "CHAXIGO CA-489 디스크 다이얼 메시 쿼츠 시계",
+    "originalName": "Đồng hồ thạch anh CHAXIGO CA-489 dây lưới thép không gỉ",
+    "price": 69000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/ca489/09.webp",
+    "images": [
+      "assets/imported/watches/ca489/09.webp",
+      "assets/imported/watches/ca489/01.webp",
+      "assets/imported/watches/ca489/02.webp",
+      "assets/imported/watches/ca489/03.webp",
+      "assets/imported/watches/ca489/04.webp",
+      "assets/imported/watches/ca489/05.webp",
+      "assets/imported/watches/ca489/06.webp",
+      "assets/imported/watches/ca489/07.webp",
+      "assets/imported/watches/ca489/08.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/ca489/11.webp",
+      "assets/imported/watches/ca489/12.webp",
+      "assets/imported/watches/ca489/13.webp",
+      "assets/imported/watches/ca489/14.webp",
+      "assets/imported/watches/ca489/15.webp",
+      "assets/imported/watches/ca489/16.webp",
+      "assets/imported/watches/ca489/17.webp",
+      "assets/imported/watches/ca489/18.webp",
+      "assets/imported/watches/ca489/19.webp",
+      "assets/imported/watches/ca489/20.webp"
+    ],
+    "colors": [
+      "실버",
+      "블랙"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "원형 디스크 다이얼과 스테인리스 스틸 메시 스트랩을 갖춘 남녀공용 쿼츠 시계입니다. 합금 케이스에 스트랩 너비 20 mm, 다이얼 지름 43 mm, 케이스 두께 13 mm로 안내되어 있습니다.\n\n판매처 표기 방수 성능은 30 m입니다. 일상 착용용이며 샤워나 수영 시에는 착용을 피하고, 수중에서 버튼을 조작하지 마세요.\n\n구성품은 CHAXIGO CA-489 시계 1개와 포장 상자입니다.",
+    "specs": [
+      "쿼츠 무브먼트",
+      "합금 케이스",
+      "스테인리스 스틸 메시 스트랩",
+      "다이얼 지름 43 mm · 케이스 두께 13 mm · 스트랩 너비 20 mm",
+      "판매처 표기 방수 성능 30 m"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-thach-anh-chaxigo-ca-489-unisex-day-thep-khong-gi/1733062010505299004"
   }
 ];
