@@ -4861,5 +4861,50 @@ window.IMPORTED_PRODUCTS = [
       "레드·오렌지 포인트"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/1738346997889598702"
+  },
+  {
+    "id": "watch-1730088632551115011",
+    "name": "Hugi HG602 스톤 베젤 실리콘 시계",
+    "originalName": "Đồng hồ nam nữ Hugi HG602 dây silicon khóa thông minh",
+    "price": 75000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1730088632551115011/04.webp",
+    "images": [
+      "assets/imported/watches/1730088632551115011/01.webp",
+      "assets/imported/watches/1730088632551115011/02.webp",
+      "assets/imported/watches/1730088632551115011/03.webp",
+      "assets/imported/watches/1730088632551115011/04.webp",
+      "assets/imported/watches/1730088632551115011/05.webp",
+      "assets/imported/watches/1730088632551115011/06.webp",
+      "assets/imported/watches/1730088632551115011/07.webp",
+      "assets/imported/watches/1730088632551115011/08.webp",
+      "assets/imported/watches/1730088632551115011/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1730088632551115011/10.webp",
+      "assets/imported/watches/1730088632551115011/11.webp",
+      "assets/imported/watches/1730088632551115011/12.webp",
+      "assets/imported/watches/1730088632551115011/13.webp",
+      "assets/imported/watches/1730088632551115011/14.webp",
+      "assets/imported/watches/1730088632551115011/15.webp",
+      "assets/imported/watches/1730088632551115011/16.webp",
+      "assets/imported/watches/1730088632551115011/17.webp",
+      "assets/imported/watches/1730088632551115011/18.webp"
+    ],
+    "colors": [
+      "블랙",
+      "실버",
+      "로즈골드"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "Hugi HG602는 스톤 장식 베젤과 실리콘 스트랩을 갖춘 배터리식 손목시계입니다. 판매처는 큰 손목용 42 mm와 작은 손목에도 맞는 38 mm를 안내합니다. 두께는 10 mm이며, 조절 가능한 스트랩은 길이 24 cm, 너비 20 mm입니다. 경질 유리와 길이 조절형 버클을 사용합니다.\n\n판매처 안내에 따르면 가벼운 비에 노출되는 정도로 사용하고 물에 잠기지 않도록 주의해야 합니다. 구성품은 시계 1개, 예비 배터리 1개, 상자 1개입니다. 12개월 보증은 원판매처 안내입니다.",
+    "specs": [
+      "모델 Hugi HG602",
+      "다이얼 38 mm 또는 42 mm · 두께 10 mm",
+      "실리콘 스트랩 240 × 20 mm",
+      "길이 조절형 버클"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1730088632551115011"
   }
 ];
