@@ -3831,5 +3831,562 @@ window.IMPORTED_PRODUCTS = [
       "판매처 표기 방수 성능 30 m"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/dong-ho-thach-anh-chaxigo-ca-489-unisex-day-thep-khong-gi/1733062010505299004"
+  },
+  {
+    "id": "watch-1738755189297350040",
+    "name": "드래곤 클로 라운드 아날로그 시계",
+    "originalName": "Đồng hồ nam Rồng gai nhọn Đèn ngủ",
+    "price": 69000,
+    "colors": [
+      "레드",
+      "그린",
+      "블랙",
+      "실버"
+    ],
+    "description": "용 발톱을 닮은 장식과 입체적인 금속 링크가 특징인 남녀공용 아날로그 손목시계입니다. 원형 케이스와 스트랩은 합금이며, 케이스 두께는 12 mm, 스트랩 길이는 약 21.8 cm입니다. 판매처는 야간 조명 기능과 버튼형 배터리 1개 포함으로 안내합니다.\n\n구성품은 시계 1개입니다. 조명과 화면에 따라 색상이 다르게 보일 수 있으며, 판매처의 수작업 측정 기준으로 1–2 cm 오차가 있을 수 있습니다.",
+    "specs": [
+      "아날로그 표시",
+      "원형 합금 케이스 · 두께 12 mm",
+      "합금 스트랩 · 길이 약 21.8 cm",
+      "버튼형 배터리 1개 포함"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/dragon/02.webp",
+    "images": [
+      "assets/imported/watches/dragon/01.webp",
+      "assets/imported/watches/dragon/02.webp",
+      "assets/imported/watches/dragon/03.webp",
+      "assets/imported/watches/dragon/04.webp",
+      "assets/imported/watches/dragon/05.webp",
+      "assets/imported/watches/dragon/06.webp",
+      "assets/imported/watches/dragon/07.webp",
+      "assets/imported/watches/dragon/08.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/dragon/09.webp",
+      "assets/imported/watches/dragon/10.webp",
+      "assets/imported/watches/dragon/11.webp",
+      "assets/imported/watches/dragon/12.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1738755189297350040"
+  },
+  {
+    "id": "watch-1739097505186678694",
+    "name": "트리플 서브다이얼 장식 쿼츠 시계",
+    "originalName": "Watch + Bracelet New Decorated Fake Three-eye Casual Fashion Men’s Watch",
+    "price": 65000,
+    "colors": [
+      "블루",
+      "화이트"
+    ],
+    "description": "세 개의 장식용 서브다이얼을 배치한 남성용 쿼츠 시계입니다. 합금 케이스와 스트랩, 합금 잠금장치, 강화 미네랄 유리를 사용합니다. 다이얼 지름은 38 mm, 케이스 두께는 8 mm입니다. 함께 소개된 팔찌의 길이는 23 cm입니다.\n\n시간을 맞추려면 용두를 당겨 돌린 뒤 다시 눌러 주세요. 판매처는 물방울이 튀는 정도를 기준으로 안내하며, 목욕이나 침수 상황에서는 사용을 피하고 뜨거운 물과 증기에 노출시키지 마세요.\n\n상세 설명에는 완충 포장된 시계 1개가 기재되어 있습니다. 팔찌 구성은 구매 옵션을 확인해 주세요.",
+    "specs": [
+      "쿼츠 무브먼트",
+      "다이얼 지름 38 mm · 케이스 두께 8 mm",
+      "합금 케이스 및 스트랩",
+      "강화 미네랄 유리"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/three-eye/07.webp",
+    "images": [
+      "assets/imported/watches/three-eye/01.webp",
+      "assets/imported/watches/three-eye/02.webp",
+      "assets/imported/watches/three-eye/03.webp",
+      "assets/imported/watches/three-eye/04.webp",
+      "assets/imported/watches/three-eye/05.webp",
+      "assets/imported/watches/three-eye/06.webp",
+      "assets/imported/watches/three-eye/07.webp",
+      "assets/imported/watches/three-eye/08.webp",
+      "assets/imported/watches/three-eye/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/three-eye/01.webp",
+      "assets/imported/watches/three-eye/08.webp",
+      "assets/imported/watches/three-eye/09.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1739097505186678694"
+  },
+  {
+    "id": "watch-1731436236570068938",
+    "name": "스팀펑크 골드톤 오버사이즈 시계",
+    "originalName": "Đồng Hồ Steampunk Bằng Thép Không Gỉ Siêu Lớn 280g",
+    "price": 90000,
+    "colors": [
+      "골드"
+    ],
+    "description": "기어가 드러나는 다이얼 디자인과 골드톤 금속 스트랩을 갖춘 오버사이즈 남성 시계입니다. 판매처는 스테인리스 스틸과 선물 상자 구성을 안내합니다. 다이얼 지름은 52 mm, 두께는 18 mm입니다. 스트랩 너비는 26 mm, 길이는 220 mm이며, 표기 무게는 약 280 g입니다. 치수는 수작업으로 측정되어 약간의 차이가 있을 수 있습니다.",
+    "specs": [
+      "다이얼 지름 52 mm · 두께 18 mm",
+      "스트랩 너비 26 mm · 길이 220 mm",
+      "판매처 표기 무게 약 280 g"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/steampunk/03.webp",
+    "images": [
+      "assets/imported/watches/steampunk/01.webp",
+      "assets/imported/watches/steampunk/02.webp",
+      "assets/imported/watches/steampunk/03.webp",
+      "assets/imported/watches/steampunk/04.webp",
+      "assets/imported/watches/steampunk/05.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/steampunk/06.webp",
+      "assets/imported/watches/steampunk/07.webp",
+      "assets/imported/watches/steampunk/08.webp",
+      "assets/imported/watches/steampunk/09.webp",
+      "assets/imported/watches/steampunk/10.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1731436236570068938"
+  },
+  {
+    "id": "watch-1730343756966890459",
+    "name": "FOXBOX FB0047 듀얼 마그네틱 볼 시계",
+    "originalName": "Foxbox Đồng hồ thiết kế từ tính với hai viên bi",
+    "price": 85000,
+    "colors": [
+      "블랙",
+      "옐로"
+    ],
+    "description": "일반 시곗바늘 대신 두 개의 금속 볼이 자력으로 움직이며 시간을 표시하는 FOXBOX 시계입니다. 손목을 편하게 감싸는 스트랩과 로마 숫자 다이얼을 갖췄으며, 메탈과 가죽 스트랩 선택지가 안내되어 있습니다.\n\n바깥쪽 볼은 시, 안쪽 볼은 분을 표시합니다. 용두를 당겨 돌리면 시간을 조정할 수 있습니다. 시계를 흔들면 볼이 움직일 수 있으며, 시계가 멈춰 있으면 표시 위치로 돌아옵니다.\n\n원판매처에 따르면 선물 상자가 포함됩니다. 품질 및 사후 지원은 원판매처의 매장 채팅으로 문의할 수 있습니다.",
+    "specs": [
+      "듀얼 마그네틱 볼 표시",
+      "로마 숫자 다이얼",
+      "가죽 또는 스테인리스 스틸 스트랩",
+      "모델 FB0047"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/foxbox/02.webp",
+    "images": [
+      "assets/imported/watches/foxbox/01.webp",
+      "assets/imported/watches/foxbox/02.webp",
+      "assets/imported/watches/foxbox/03.webp",
+      "assets/imported/watches/foxbox/04.webp",
+      "assets/imported/watches/foxbox/05.webp",
+      "assets/imported/watches/foxbox/06-ko.png",
+      "assets/imported/watches/foxbox/07.webp",
+      "assets/imported/watches/foxbox/08.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/foxbox/09.webp",
+      "assets/imported/watches/foxbox/10.webp",
+      "assets/imported/watches/foxbox/11.webp",
+      "assets/imported/watches/foxbox/12.webp",
+      "assets/imported/watches/foxbox/13.webp",
+      "assets/imported/watches/foxbox/14.webp",
+      "assets/imported/watches/foxbox/15.webp",
+      "assets/imported/watches/foxbox/16.webp",
+      "assets/imported/watches/foxbox/17.webp",
+      "assets/imported/watches/foxbox/18.webp",
+      "assets/imported/watches/foxbox/19.webp",
+      "assets/imported/watches/foxbox/20.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1730343756966890459"
+  },
+  {
+    "id": "watch-1735487267880273477",
+    "name": "CILOA PT1453 에일리언 클로 Y2K 시계",
+    "originalName": "CILOA Đồng hồ nam thập niên 2000 móng ngoài hành tinh PT1453",
+    "price": 79000,
+    "colors": [
+      "블랙",
+      "레드",
+      "멀티컬러"
+    ],
+    "description": "Y2K 스타일의 발톱형 베젤과 입체 링크 스트랩을 갖춘 CILOA PT1453입니다. 다이얼은 40 × 40 mm, 케이스 두께는 12 mm, 스트랩 너비는 18 mm입니다. 판매처 측정 기준 약 0.5 mm 오차가 있을 수 있습니다.\n\n원판매처 안내에 따르면 구매나 사용 중 문제가 생겼을 때 매장 고객센터에 문의할 수 있습니다. 포장이 온전하고 미사용 상태이며 사용자 과실이 확인되지 않을 경우, 판매처는 교환과 교환 배송비 부담을 안내합니다.",
+    "specs": [
+      "다이얼 40 × 40 mm",
+      "케이스 두께 12 mm",
+      "스트랩 너비 18 mm",
+      "원판매처 표기 방수 3 ATM"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/ciloa/04.webp",
+    "images": [
+      "assets/imported/watches/ciloa/01-ko.png",
+      "assets/imported/watches/ciloa/02-ko.png",
+      "assets/imported/watches/ciloa/03.webp",
+      "assets/imported/watches/ciloa/04.webp",
+      "assets/imported/watches/ciloa/05.webp",
+      "assets/imported/watches/ciloa/06.webp",
+      "assets/imported/watches/ciloa/09.webp",
+      "assets/imported/watches/ciloa/10-ko.png"
+    ],
+    "detailImages": [
+      "assets/imported/watches/ciloa/11.webp",
+      "assets/imported/watches/ciloa/12.webp",
+      "assets/imported/watches/ciloa/13.webp",
+      "assets/imported/watches/ciloa/14.webp",
+      "assets/imported/watches/ciloa/15.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1735487267880273477"
+  },
+  {
+    "id": "watch-1738566401302234370",
+    "name": "토노 스켈레톤 실리콘 쿼츠 시계",
+    "originalName": "Đồng hồ nam Richard thiết kế rỗng hình thùng rượu vang, đồng hồ thạch anh với dây silicone dành cho nam, bán sỉ, đồng hồ thạch anh với dây silicone dành cho nam, bán sỉ.",
+    "price": 74000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738566401302234370/01.webp",
+    "images": [
+      "assets/imported/watches/1738566401302234370/01.webp",
+      "assets/imported/watches/1738566401302234370/02.webp",
+      "assets/imported/watches/1738566401302234370/03.webp",
+      "assets/imported/watches/1738566401302234370/04.webp",
+      "assets/imported/watches/1738566401302234370/05.webp",
+      "assets/imported/watches/1738566401302234370/06.webp",
+      "assets/imported/watches/1738566401302234370/07.webp",
+      "assets/imported/watches/1738566401302234370/08.webp",
+      "assets/imported/watches/1738566401302234370/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738566401302234370/10.webp",
+      "assets/imported/watches/1738566401302234370/11.webp",
+      "assets/imported/watches/1738566401302234370/12.webp",
+      "assets/imported/watches/1738566401302234370/13.webp",
+      "assets/imported/watches/1738566401302234370/14.webp",
+      "assets/imported/watches/1738566401302234370/15.webp",
+      "assets/imported/watches/1738566401302234370/16.webp",
+      "assets/imported/watches/1738566401302234370/17.webp",
+      "assets/imported/watches/1738566401302234370/18.webp"
+    ],
+    "colors": [
+      "블랙",
+      "화이트",
+      "네이비",
+      "그린",
+      "레드"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "와인통을 닮은 토노형 케이스 안에 기계 구조가 보이는 듯한 다이얼을 배치한 남성용 쿼츠 시계입니다. 실리콘 스트랩과 여러 색상의 선택지를 갖춘 모델입니다.",
+    "specs": [
+      "토노형 케이스",
+      "쿼츠 무브먼트",
+      "실리콘 스트랩"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738566401302234370"
+  },
+  {
+    "id": "watch-1738766432425641218",
+    "name": "로즈골드 토노 팬더 다이얼 시계",
+    "originalName": "Đồng hồ đeo tay Richard Panda có thiết kế hình thùng, phong cách và hiện đại, với chức năng lịch, chống nước, chất lượng cao; đồng hồ nam Richard dành cho học sinh/sinh viên, sản phẩm bán chạy để xuất khẩu.",
+    "price": 79000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738766432425641218/01.webp",
+    "images": [
+      "assets/imported/watches/1738766432425641218/01.webp",
+      "assets/imported/watches/1738766432425641218/02.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738766432425641218/03.webp",
+      "assets/imported/watches/1738766432425641218/04.webp",
+      "assets/imported/watches/1738766432425641218/05.webp",
+      "assets/imported/watches/1738766432425641218/06.webp",
+      "assets/imported/watches/1738766432425641218/07.webp",
+      "assets/imported/watches/1738766432425641218/08.webp",
+      "assets/imported/watches/1738766432425641218/09.webp",
+      "assets/imported/watches/1738766432425641218/10.webp",
+      "assets/imported/watches/1738766432425641218/11.webp",
+      "assets/imported/watches/1738766432425641218/12.webp"
+    ],
+    "colors": [
+      "레드",
+      "화이트",
+      "블랙",
+      "블루",
+      "옐로",
+      "그린"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "로즈골드 톤의 토노 케이스와 밝고 어두운 색을 대비시킨 팬더 스타일 다이얼을 갖춘 남성 시계입니다. 판매처는 날짜 표시와 방수 기능을 안내하지만 방수 등급은 표기하지 않았습니다.",
+    "specs": [
+      "토노형 케이스",
+      "팬더 스타일 다이얼",
+      "판매처 표기 날짜 표시"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738766432425641218"
+  },
+  {
+    "id": "watch-1737665139114543006",
+    "name": "Y2K 피시본 링크 아날로그 시계",
+    "originalName": "Đồng hồ đeo tay nam thiết kế xương cá, mẫu có lỗ hình con sâu độc đáo đang thịnh hành, phong cách Y2K thế kỷ 21 tuyệt vời và sáng tạo",
+    "price": 83000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1737665139114543006/03.webp",
+    "images": [
+      "assets/imported/watches/1737665139114543006/01.webp",
+      "assets/imported/watches/1737665139114543006/02.webp",
+      "assets/imported/watches/1737665139114543006/03.webp",
+      "assets/imported/watches/1737665139114543006/04.webp",
+      "assets/imported/watches/1737665139114543006/05.webp",
+      "assets/imported/watches/1737665139114543006/06.webp",
+      "assets/imported/watches/1737665139114543006/07.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1737665139114543006/08.webp",
+      "assets/imported/watches/1737665139114543006/09.webp",
+      "assets/imported/watches/1737665139114543006/10.webp",
+      "assets/imported/watches/1737665139114543006/11.webp",
+      "assets/imported/watches/1737665139114543006/12.webp",
+      "assets/imported/watches/1737665139114543006/13.webp",
+      "assets/imported/watches/1737665139114543006/14.webp",
+      "assets/imported/watches/1737665139114543006/15.webp",
+      "assets/imported/watches/1737665139114543006/16.webp",
+      "assets/imported/watches/1737665139114543006/17.webp",
+      "assets/imported/watches/1737665139114543006/18.webp",
+      "assets/imported/watches/1737665139114543006/19.webp"
+    ],
+    "colors": [
+      "실버",
+      "블랙",
+      "레드",
+      "그린",
+      "샴페인"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "물고기 뼈처럼 이어지는 조형적인 링크와 타원형 다이얼이 특징인 Y2K 스타일 손목시계입니다. 실버 또는 블랙 케이스와 다양한 다이얼 색상 조합을 사진에서 확인할 수 있습니다.",
+    "specs": [
+      "타원형 아날로그 다이얼",
+      "피시본 디자인 링크 스트랩"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1737665139114543006"
+  },
+  {
+    "id": "watch-1730787661994428847",
+    "name": "SMAEL 8109 야광 스포츠 디지털 시계",
+    "originalName": "Đồng Hồ Điện Tử, SMAEL, Dành Cho Nam, Thích Hợp Cho Học Sinh Và Thể Thao, Không Thấm Nước, Phát Sáng Trong Bóng Tối, Đa Năng, Phong Cách Ngoài Trời, Hình Vuông Cá Tính, 8109",
+    "price": 72000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1730787661994428847/04.webp",
+    "images": [
+      "assets/imported/watches/1730787661994428847/01.webp",
+      "assets/imported/watches/1730787661994428847/02.webp",
+      "assets/imported/watches/1730787661994428847/03.webp",
+      "assets/imported/watches/1730787661994428847/04.webp",
+      "assets/imported/watches/1730787661994428847/05.webp",
+      "assets/imported/watches/1730787661994428847/06.webp",
+      "assets/imported/watches/1730787661994428847/07.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1730787661994428847/08.webp",
+      "assets/imported/watches/1730787661994428847/09.webp",
+      "assets/imported/watches/1730787661994428847/10.webp",
+      "assets/imported/watches/1730787661994428847/11.webp",
+      "assets/imported/watches/1730787661994428847/12.webp",
+      "assets/imported/watches/1730787661994428847/13.webp",
+      "assets/imported/watches/1730787661994428847/14.webp",
+      "assets/imported/watches/1730787661994428847/15.webp",
+      "assets/imported/watches/1730787661994428847/16.webp",
+      "assets/imported/watches/1730787661994428847/17.webp",
+      "assets/imported/watches/1730787661994428847/18.webp",
+      "assets/imported/watches/1730787661994428847/19.webp",
+      "assets/imported/watches/1730787661994428847/20.webp",
+      "assets/imported/watches/1730787661994428847/21.webp",
+      "assets/imported/watches/1730787661994428847/22.webp",
+      "assets/imported/watches/1730787661994428847/23.webp",
+      "assets/imported/watches/1730787661994428847/24.webp",
+      "assets/imported/watches/1730787661994428847/25.webp",
+      "assets/imported/watches/1730787661994428847/26.webp",
+      "assets/imported/watches/1730787661994428847/27.webp",
+      "assets/imported/watches/1730787661994428847/28.webp",
+      "assets/imported/watches/1730787661994428847/29.webp",
+      "assets/imported/watches/1730787661994428847/30.webp",
+      "assets/imported/watches/1730787661994428847/31.webp",
+      "assets/imported/watches/1730787661994428847/32.webp"
+    ],
+    "colors": [
+      "블랙",
+      "블루",
+      "그린",
+      "옐로",
+      "핑크"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "SMAEL 8109는 각진 케이스와 어두운 곳에서 켤 수 있는 LED 조명을 갖춘 스포츠 시계입니다. 판매처 이미지는 스테인리스 스틸 뒷면, 미네랄 유리, TPU 스트랩, 다기능 버튼을 안내합니다. 방수 성능은 판매처 표기 50 m입니다.",
+    "specs": [
+      "모델 SMAEL 8109",
+      "LED 백라이트",
+      "TPU 스트랩 · 스테인리스 스틸 뒷면",
+      "판매처 표기 방수 50 m"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-dien-tu-smael-8109-cho-nam-chong-nuoc-phat-sang/1730787661994428847"
+  },
+  {
+    "id": "watch-1729818794090596802",
+    "name": "골드톤 스퀘어 빅다이얼 시계",
+    "originalName": "Đồng Hồ Thời Trang Nam, Mặt Số Lớn, Đồng Hồ Đeo Tay Vuông Độc Đáo Có Lịch, Để Mua Sắm, Cắm Trại, Đi Bộ",
+    "price": 85000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1729818794090596802/02.webp",
+    "images": [
+      "assets/imported/watches/1729818794090596802/01.webp",
+      "assets/imported/watches/1729818794090596802/02.webp",
+      "assets/imported/watches/1729818794090596802/03.webp",
+      "assets/imported/watches/1729818794090596802/04.webp",
+      "assets/imported/watches/1729818794090596802/05.webp",
+      "assets/imported/watches/1729818794090596802/06.webp",
+      "assets/imported/watches/1729818794090596802/07.webp",
+      "assets/imported/watches/1729818794090596802/08.webp",
+      "assets/imported/watches/1729818794090596802/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1729818794090596802/01.webp",
+      "assets/imported/watches/1729818794090596802/03.webp",
+      "assets/imported/watches/1729818794090596802/04.webp",
+      "assets/imported/watches/1729818794090596802/05.webp",
+      "assets/imported/watches/1729818794090596802/06.webp",
+      "assets/imported/watches/1729818794090596802/07.webp",
+      "assets/imported/watches/1729818794090596802/08.webp",
+      "assets/imported/watches/1729818794090596802/09.webp"
+    ],
+    "colors": [
+      "블루",
+      "화이트",
+      "블랙"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "클래식한 사각 금속 케이스와 입체적인 시곗바늘이 특징인 남성 시계입니다. 월과 날짜를 확인할 수 있는 디자인으로 소개되며 판매처는 야광 표시를 안내합니다. 일상이나 업무, 모임에서 착용하기 좋습니다.\n\n스틸 스트랩과 미네랄 유리를 사용합니다. 케이스 크기는 51 × 60 mm, 두께 14 mm, 스트랩 너비 36 mm, 무게 202 g입니다. 수작업 측정과 화면 설정에 따라 치수와 색상에 차이가 있을 수 있습니다. 수령 후 궁금한 점은 원판매처에 문의할 수 있습니다.",
+    "specs": [
+      "스틸 스트랩 · 미네랄 유리",
+      "케이스 51 × 60 mm · 두께 14 mm",
+      "스트랩 너비 36 mm · 무게 202 g"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-thoi-trang-nam-mat-so-lon-thiet-ke-co-dien-deo-thoai-mai-mon-qua-ly-tuong/1729818794090596802"
+  },
+  {
+    "id": "watch-1733061767426049396",
+    "name": "미니멀 라운드 데이트 쿼츠 시계",
+    "originalName": "Người dùng chung nam nữ, đồng hồ thạch anh, thời trang, thiết kế đặc biệt, chống nước, hoa văn và ngoại hình, thiết kế độc đáo, món quà bất ngờ",
+    "price": 67000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1733061767426049396/05.webp",
+    "images": [
+      "assets/imported/watches/1733061767426049396/01.webp",
+      "assets/imported/watches/1733061767426049396/02.webp",
+      "assets/imported/watches/1733061767426049396/03.webp",
+      "assets/imported/watches/1733061767426049396/04.webp",
+      "assets/imported/watches/1733061767426049396/05.webp",
+      "assets/imported/watches/1733061767426049396/06.webp",
+      "assets/imported/watches/1733061767426049396/07.webp",
+      "assets/imported/watches/1733061767426049396/08.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1733061767426049396/09.webp",
+      "assets/imported/watches/1733061767426049396/10.webp",
+      "assets/imported/watches/1733061767426049396/11.webp",
+      "assets/imported/watches/1733061767426049396/12.webp",
+      "assets/imported/watches/1733061767426049396/13.webp",
+      "assets/imported/watches/1733061767426049396/14.webp",
+      "assets/imported/watches/1733061767426049396/15.webp",
+      "assets/imported/watches/1733061767426049396/16.webp",
+      "assets/imported/watches/1733061767426049396/17.webp"
+    ],
+    "colors": [
+      "화이트",
+      "블랙"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "군더더기 없는 다이얼이 특징인 남녀공용 데일리 쿼츠 시계입니다. 판매처는 화이트 세라믹 스트랩과 블랙 다이얼 조합, 날짜 표시, 선물 상자 제공을 안내합니다. 여러 색상 선택지가 있으며 방수 등급은 별도로 표시되어 있지 않습니다.",
+    "specs": [
+      "쿼츠 무브먼트",
+      "판매처 표기 날짜 표시",
+      "화이트 세라믹 스트랩 옵션",
+      "판매처 표기 선물 상자"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-quartz-nam-chong-nuoc-nhieu-mau-sac-hop-qua-tang-unisex/1733061767426049396"
+  },
+  {
+    "id": "watch-1731168718465042334",
+    "name": "사이버 Y2K 비대칭 라운드 시계",
+    "originalName": "Đồng Hồ Nam, Y2k, Hình Đặc Biệt, Lưỡi Chính Hãng, Đẹp Trai, Chống Nước, Mới, 2025 đồng hồ nam độc lạ carnival vintage cyber y2k watch nữ kiểu đẹp shop đồng hồ nam đẹp",
+    "price": 86000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1731168718465042334/01.webp",
+    "images": [
+      "assets/imported/watches/1731168718465042334/01.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1731168718465042334/02.webp",
+      "assets/imported/watches/1731168718465042334/03.webp",
+      "assets/imported/watches/1731168718465042334/04.webp",
+      "assets/imported/watches/1731168718465042334/05.webp",
+      "assets/imported/watches/1731168718465042334/06.webp",
+      "assets/imported/watches/1731168718465042334/07.webp",
+      "assets/imported/watches/1731168718465042334/08.webp",
+      "assets/imported/watches/1731168718465042334/09.webp",
+      "assets/imported/watches/1731168718465042334/10.webp"
+    ],
+    "colors": [
+      "블루",
+      "화이트",
+      "그린",
+      "블랙"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "입체적인 비대칭 케이스와 곡선 링크를 조합한 Y2K 스타일 손목시계입니다. 다이얼 색상에 따라 푸른빛, 흰색, 녹색, 검은색 디자인이 보입니다. 판매처는 방수 기능을 안내하지만 등급은 확인되지 않았습니다.",
+    "specs": [
+      "비대칭 원형 케이스",
+      "링크형 스트랩",
+      "다이얼 색상 옵션"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/dong-ho-nam-y2k-vintage-cyber-thiet-ke-doc-dao-ben-bi/1731168718465042334"
+  },
+  {
+    "id": "watch-1738966876958655961",
+    "name": "스켈레톤 다이얼 실리콘 스트랩 시계",
+    "originalName": "dây silicon,Đồng hồ nam, thiết kế lộ máy, phong cách ngoài trời, thường ngày, thời trang,",
+    "price": 70000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1738966876958655961/04.webp",
+    "images": [
+      "assets/imported/watches/1738966876958655961/01.webp",
+      "assets/imported/watches/1738966876958655961/02.webp",
+      "assets/imported/watches/1738966876958655961/03.webp",
+      "assets/imported/watches/1738966876958655961/04.webp",
+      "assets/imported/watches/1738966876958655961/05.webp",
+      "assets/imported/watches/1738966876958655961/06.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1738966876958655961/07.webp",
+      "assets/imported/watches/1738966876958655961/08.webp",
+      "assets/imported/watches/1738966876958655961/09.webp",
+      "assets/imported/watches/1738966876958655961/10.webp",
+      "assets/imported/watches/1738966876958655961/11.webp",
+      "assets/imported/watches/1738966876958655961/12.webp",
+      "assets/imported/watches/1738966876958655961/13.webp",
+      "assets/imported/watches/1738966876958655961/14.webp",
+      "assets/imported/watches/1738966876958655961/15.webp",
+      "assets/imported/watches/1738966876958655961/16.webp",
+      "assets/imported/watches/1738966876958655961/17.webp"
+    ],
+    "colors": [
+      "화이트",
+      "블루",
+      "블랙"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "다이얼 내부가 보이는 스켈레톤 디자인과 실리콘 스트랩을 갖춘 남성 손목시계입니다. 각진 베젤을 적용한 형태로, 일상이나 야외 스타일에 어울립니다.",
+    "specs": [
+      "스켈레톤 스타일 다이얼",
+      "실리콘 스트랩"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1738966876958655961"
   }
 ];
