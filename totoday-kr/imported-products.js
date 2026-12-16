@@ -4388,5 +4388,145 @@ window.IMPORTED_PRODUCTS = [
       "실리콘 스트랩"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/1738966876958655961"
+  },
+  {
+    "id": "watch-1738629248520127586",
+    "name": "주얼 베젤 빅 토노 쿼츠 시계",
+    "originalName": "Đồng hồ nam thạch anh dạng thùng mặt số lớn thiết kế lộ bộ phận bên trong",
+    "price": 88000,
+    "colors": [
+      "레드",
+      "블루",
+      "오렌지",
+      "블랙",
+      "옐로"
+    ],
+    "description": "토노형 케이스와 오픈워크 스타일 다이얼에 스톤 장식 베젤을 적용한 남성용 쿼츠 시계입니다. 다이얼에는 톱니바퀴를 연상시키는 입체적인 디테일을 넣었습니다. 판매처 이미지의 표기 치수는 케이스 42 × 50 mm, 두께 17 mm, 스트랩 너비 27 mm, 길이 260 mm, 무게 103 g입니다.",
+    "specs": [
+      "토노형 오픈워크 스타일 다이얼",
+      "쿼츠 무브먼트",
+      "케이스 42 × 50 mm · 두께 17 mm",
+      "스트랩 너비 27 mm · 길이 260 mm",
+      "판매처 표기 무게 103 g"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/chrono-tonneau/03.webp",
+    "images": [
+      "assets/imported/watches/chrono-tonneau/01.webp",
+      "assets/imported/watches/chrono-tonneau/02.webp",
+      "assets/imported/watches/chrono-tonneau/03.webp",
+      "assets/imported/watches/chrono-tonneau/04.webp",
+      "assets/imported/watches/chrono-tonneau/05.webp",
+      "assets/imported/watches/chrono-tonneau/06.webp",
+      "assets/imported/watches/chrono-tonneau/07.webp",
+      "assets/imported/watches/chrono-tonneau/08.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/chrono-tonneau/09.webp",
+      "assets/imported/watches/chrono-tonneau/10.webp",
+      "assets/imported/watches/chrono-tonneau/11.webp",
+      "assets/imported/watches/chrono-tonneau/12.webp",
+      "assets/imported/watches/chrono-tonneau/13.webp",
+      "assets/imported/watches/chrono-tonneau/14.webp",
+      "assets/imported/watches/chrono-tonneau/15.webp",
+      "assets/imported/watches/chrono-tonneau/16.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1738629248520127586"
+  },
+  {
+    "id": "watch-1736212243108955795",
+    "name": "SANDA 9503 아머 링크 Y2K 쿼츠 시계",
+    "originalName": "Đồng hồ quartz nam SANDA 9503 dây đeo giáp nhiều liên kết phong cách Y2K",
+    "price": 78000,
+    "colors": [
+      "실버",
+      "블랙",
+      "골드",
+      "블루"
+    ],
+    "description": "갑옷처럼 겹쳐 보이는 다중 링크 스트랩과 비대칭 Y2K 실루엣을 갖춘 SANDA 9503입니다. 판매처는 쿼츠 무브먼트, ABS 케이스, 304 스테인리스 스틸 뒷면, 야광 표시를 안내합니다. 판매처 표기 방수 등급은 5 ATM입니다.",
+    "specs": [
+      "모델 SANDA 9503",
+      "쿼츠 무브먼트",
+      "ABS 케이스 · 304 스테인리스 스틸 뒷면",
+      "판매처 표기 방수 5 ATM"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/sanda9503/01.webp",
+    "images": [
+      "assets/imported/watches/sanda9503/01.webp",
+      "assets/imported/watches/sanda9503/02.webp",
+      "assets/imported/watches/sanda9503/03.webp",
+      "assets/imported/watches/sanda9503/04.webp",
+      "assets/imported/watches/sanda9503/05.webp",
+      "assets/imported/watches/sanda9503/06.webp",
+      "assets/imported/watches/sanda9503/07.webp",
+      "assets/imported/watches/sanda9503/08.webp",
+      "assets/imported/watches/sanda9503/09.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/sanda9503/10.webp",
+      "assets/imported/watches/sanda9503/11.webp",
+      "assets/imported/watches/sanda9503/12.webp",
+      "assets/imported/watches/sanda9503/13.webp",
+      "assets/imported/watches/sanda9503/14.webp",
+      "assets/imported/watches/sanda9503/15.webp",
+      "assets/imported/watches/sanda9503/16.webp",
+      "assets/imported/watches/sanda9503/17.webp",
+      "assets/imported/watches/sanda9503/18.webp",
+      "assets/imported/watches/sanda9503/19.webp",
+      "assets/imported/watches/sanda9503/20.webp",
+      "assets/imported/watches/sanda9503/21.webp",
+      "assets/imported/watches/sanda9503/22.webp",
+      "assets/imported/watches/sanda9503/23.webp",
+      "assets/imported/watches/sanda9503/24.webp",
+      "assets/imported/watches/sanda9503/25.webp",
+      "assets/imported/watches/sanda9503/26.webp",
+      "assets/imported/watches/sanda9503/27.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1736212243108955795"
+  },
+  {
+    "id": "watch-1738885732991665937",
+    "name": "아이스드 아웃 로마 숫자 데이트 시계",
+    "originalName": "Đồng hồ Iced Out lát đá kiểu Hip Hop hiển thị ngày",
+    "price": 74000,
+    "colors": [
+      "그린",
+      "블루",
+      "레드"
+    ],
+    "description": "스톤 장식 베젤과 링크 브레이슬릿을 조합한 힙합 스타일의 남성 아날로그 시계입니다. 원형 다이얼에 로마 숫자와 날짜 표시를 적용했습니다. 판매처 표기 소재는 스테인리스 스틸, 유리, 합금이며 버튼형 배터리 1개를 사용합니다.\n\n스트랩은 길이 22 cm, 너비 20 mm입니다. 다이얼 지름은 43 mm, 케이스 두께는 10 mm입니다. 분리형 링크로 손목에 맞게 길이를 조절할 수 있으며, 판매처 설명에는 조정 도구와 선물 상자가 안내되어 있습니다. 구성품 표기는 시계 1개입니다.",
+    "specs": [
+      "아날로그 표시 · 날짜창",
+      "스트랩 길이 22 cm · 너비 20 mm",
+      "다이얼 지름 43 mm · 케이스 두께 10 mm",
+      "버튼형 배터리 1개 사용"
+    ],
+    "currency": "KRW",
+    "image": "assets/imported/watches/iced-out/02.webp",
+    "images": [
+      "assets/imported/watches/iced-out/01.webp",
+      "assets/imported/watches/iced-out/02.webp",
+      "assets/imported/watches/iced-out/03.webp",
+      "assets/imported/watches/iced-out/04.webp",
+      "assets/imported/watches/iced-out/05.webp",
+      "assets/imported/watches/iced-out/06.webp",
+      "assets/imported/watches/iced-out/07.webp",
+      "assets/imported/watches/iced-out/08.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/iced-out/09.webp",
+      "assets/imported/watches/iced-out/10.webp",
+      "assets/imported/watches/iced-out/11.webp",
+      "assets/imported/watches/iced-out/12.webp"
+    ],
+    "category": "watches",
+    "imported": true,
+    "source": "https://shop.tiktok.com/vn/pdp/1738885732991665937"
   }
 ];
