@@ -18,6 +18,7 @@
       <g:color>ピンク/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -43,6 +44,7 @@
       <g:color>パープル</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -68,6 +70,7 @@
       <g:color>ホワイト/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -93,6 +96,7 @@
       <g:color>ホワイト/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -118,6 +122,7 @@
       <g:color>ライムグリーン/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -143,6 +148,7 @@
       <g:color>ブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -168,6 +174,7 @@
       <g:color>ホワイト/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -193,6 +200,7 @@
       <g:color>ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -218,6 +226,7 @@
       <g:color>ライトブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -243,6 +252,7 @@
       <g:color>ブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -268,6 +278,7 @@
       <g:color>ライトブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -293,6 +304,7 @@
       <g:color>ブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -318,6 +330,7 @@
       <g:color>レッド/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -343,6 +356,7 @@
       <g:color>ネイビー/イエロー/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -368,6 +382,7 @@
       <g:color>レッド/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -393,6 +408,7 @@
       <g:color>グリーン/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -418,6 +434,7 @@
       <g:color>パープル</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -443,6 +460,7 @@
       <g:color>ライトブルー/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -468,6 +486,7 @@
       <g:color>ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -493,6 +512,7 @@
       <g:color>ホワイト/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -518,6 +538,7 @@
       <g:color>グリーン/イエロー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -543,6 +564,7 @@
       <g:color>ターコイズ/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -568,6 +590,7 @@
       <g:color>ブルー/イエロー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -593,6 +616,7 @@
       <g:color>ホワイト/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -618,6 +642,7 @@
       <g:color>パープル/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -643,6 +668,7 @@
       <g:color>ターコイズ/グリーン</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -668,6 +694,7 @@
       <g:color>ネイビー/オレンジ</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -693,6 +720,7 @@
       <g:color>ボルドー/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -718,6 +746,7 @@
       <g:color>ネイビー/ホワイト</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -743,6 +772,7 @@
       <g:color>ホワイト/グリーン</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -768,6 +798,7 @@
       <g:color>ライトブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -793,6 +824,7 @@
       <g:color>レッド</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -818,6 +850,7 @@
       <g:color>ピンク/マゼンタ</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -843,6 +876,7 @@
       <g:color>ラベンダー/パープル</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -868,6 +902,7 @@
       <g:color>レッド/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -893,6 +928,7 @@
       <g:color>ピンク/グリーン</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -918,6 +954,7 @@
       <g:color>ホワイト/パープル</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -943,6 +980,7 @@
       <g:color>ブルー/ネイビー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -968,6 +1006,7 @@
       <g:color>マゼンタ/ピンク</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -993,6 +1032,7 @@
       <g:color>オレンジ/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1018,6 +1058,7 @@
       <g:color>ピンク/ボルドー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1043,6 +1084,7 @@
       <g:color>ピンク/マゼンタ</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1068,6 +1110,7 @@
       <g:color>ホワイト/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1093,6 +1136,7 @@
       <g:color>ホワイト/パープル</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1118,6 +1162,7 @@
       <g:color>ターコイズ/ブルー</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1143,6 +1188,7 @@
       <g:color>イエロー/ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:shipping>
@@ -1168,8 +1214,2034 @@
       <g:color>ブラック</g:color>
       <g:size>M</g:size>
       <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-aurora-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-aurora/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/aurora-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>レッド/ブラック</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-aurora</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-aurora-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-aurora/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/aurora-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>レッド/ブラック</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-aurora</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-aurora-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-aurora/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/aurora-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>レッド/ブラック</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-aurora</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-aurora-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-aurora/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/aurora-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>レッド/ブラック</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-aurora</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-aurora-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [AURORA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-aurora/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/aurora-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>レッド/ブラック</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-aurora</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-tidal-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-tidal/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/tidal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-tidal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-tidal-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-tidal/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/tidal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-tidal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-tidal-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-tidal/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/tidal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-tidal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-tidal-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-tidal/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/tidal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-tidal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-tidal-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [TIDAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-tidal/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/tidal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-tidal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-volt-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-volt/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/volt-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>イエロー/ブラック</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-volt</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-volt-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-volt/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/volt-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>イエロー/ブラック</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-volt</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-volt-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-volt/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/volt-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>イエロー/ブラック</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-volt</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-volt-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-volt/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/volt-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>イエロー/ブラック</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-volt</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-volt-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [VOLT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-volt/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/volt-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>イエロー/ブラック</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-volt</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-coral-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-coral/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/coral-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>コーラル/ネイビー</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-coral</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-coral-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-coral/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/coral-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>コーラル/ネイビー</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-coral</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-coral-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-coral/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/coral-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>コーラル/ネイビー</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-coral</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-coral-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-coral/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/coral-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>コーラル/ネイビー</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-coral</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-coral-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [CORAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-coral/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/coral-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>コーラル/ネイビー</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-coral</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-jade-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [JADE] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [JADE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-jade/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/jade-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/グリーン</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-jade</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-jade-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [JADE] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [JADE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-jade/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/jade-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/グリーン</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-jade</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-jade-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [JADE] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [JADE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-jade/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/jade-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/グリーン</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-jade</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-jade-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [JADE] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [JADE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-jade/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/jade-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/グリーン</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-jade</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-jade-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [JADE] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [JADE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-jade/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/jade-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/グリーン</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-jade</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-nebula-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-nebula/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/nebula-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ピンク</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-nebula</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-nebula-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-nebula/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/nebula-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ピンク</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-nebula</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-nebula-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-nebula/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/nebula-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ピンク</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-nebula</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-nebula-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-nebula/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/nebula-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ピンク</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-nebula</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-nebula-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [NEBULA]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-nebula/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/nebula-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ピンク</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-nebula</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-glacier-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-glacier/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/glacier-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-glacier</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-glacier-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-glacier/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/glacier-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-glacier</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-glacier-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-glacier/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/glacier-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-glacier</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-glacier-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-glacier/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/glacier-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-glacier</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-glacier-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [GLACIER]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-glacier/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/glacier-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ホワイト/ブルー</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-glacier</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-phoenix-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-phoenix/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/phoenix-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-phoenix</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-phoenix-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-phoenix/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/phoenix-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-phoenix</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-phoenix-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-phoenix/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/phoenix-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-phoenix</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-phoenix-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-phoenix/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/phoenix-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-phoenix</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-phoenix-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [PHOENIX]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-phoenix/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/phoenix-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-phoenix</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lime-shift-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lime-shift/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lime-shift-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ライムグリーン/ブラック</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lime-shift</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lime-shift-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lime-shift/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lime-shift-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ライムグリーン/ブラック</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lime-shift</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lime-shift-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lime-shift/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lime-shift-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ライムグリーン/ブラック</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lime-shift</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lime-shift-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lime-shift/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lime-shift-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ライムグリーン/ブラック</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lime-shift</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lime-shift-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [LIME-SHIFT]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lime-shift/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lime-shift-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ライムグリーン/ブラック</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lime-shift</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-royal-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-royal/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/royal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ブラック</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-royal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-royal-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-royal/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/royal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ブラック</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-royal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-royal-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-royal/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/royal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ブラック</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-royal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-royal-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-royal/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/royal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ブラック</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-royal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-royal-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [ROYAL]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-royal/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/royal-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>パープル/ブラック</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-royal</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-sunrise-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-sunrise/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/sunrise-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>オレンジ/ネイビー</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-sunrise</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-sunrise-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-sunrise/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/sunrise-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>オレンジ/ネイビー</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-sunrise</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-sunrise-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-sunrise/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/sunrise-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>オレンジ/ネイビー</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-sunrise</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-sunrise-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-sunrise/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/sunrise-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>オレンジ/ネイビー</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-sunrise</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-sunrise-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [SUNRISE]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-sunrise/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/sunrise-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>オレンジ/ネイビー</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-sunrise</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-monsoon-S</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON] - S</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-monsoon/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/monsoon-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ターコイズ/ネイビー</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-monsoon</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-monsoon-M</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON] - M</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-monsoon/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/monsoon-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ターコイズ/ネイビー</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-monsoon</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-monsoon-L</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON] - L</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-monsoon/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/monsoon-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ターコイズ/ネイビー</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-monsoon</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-monsoon-XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON] - XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-monsoon/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/monsoon-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ターコイズ/ネイビー</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-monsoon</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-monsoon-2XL</g:id>
+      <g:title>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON] - 2XL</g:title>
+      <g:description>TEAMSPIRIT レディース バレーボールユニフォーム [MONSOON]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-monsoon/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/monsoon-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ターコイズ/ネイビー</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>female</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-monsoon</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-shadow-S</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW] - S</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-shadow/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/shadow-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-shadow</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-shadow-M</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW] - M</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-shadow/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/shadow-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-shadow</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-shadow-L</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW] - L</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-shadow/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/shadow-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-shadow</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-shadow-XL</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW] - XL</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-shadow/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/shadow-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-shadow</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-shadow-2XL</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW] - 2XL</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [SHADOW]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-shadow/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/shadow-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブラック/レッド</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-shadow</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lotus-S</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS] - S</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lotus/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lotus-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>アイボリー/バーガンディ</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lotus</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lotus-M</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS] - M</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lotus/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lotus-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>アイボリー/バーガンディ</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lotus</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lotus-L</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS] - L</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lotus/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lotus-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>アイボリー/バーガンディ</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lotus</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lotus-XL</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS] - XL</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lotus/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lotus-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>アイボリー/バーガンディ</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lotus</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-lotus-2XL</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS] - 2XL</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [LOTUS]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-lotus/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/lotus-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>アイボリー/バーガンディ</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-lotus</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-pacific-S</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC] - S</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-pacific/?size=S</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/pacific-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブルー/ホワイト</g:color>
+      <g:size>S</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-pacific</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-pacific-M</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC] - M</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-pacific/?size=M</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/pacific-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブルー/ホワイト</g:color>
+      <g:size>M</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-pacific</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-pacific-L</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC] - L</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-pacific/?size=L</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/pacific-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブルー/ホワイト</g:color>
+      <g:size>L</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-pacific</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-pacific-XL</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC] - XL</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-pacific/?size=XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/pacific-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブルー/ホワイト</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-pacific</g:item_group_id>
+      <g:shipping>
+        <g:country>JP</g:country>
+        <g:price>600 JPY</g:price>
+      </g:shipping>
+      <g:free_shipping_threshold>
+        <g:country>JP</g:country>
+        <g:price>10000 JPY</g:price>
+      </g:free_shipping_threshold>
+    </item>
+    <item>
+      <g:id>volleyball-pacific-2XL</g:id>
+      <g:title>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC] - 2XL</g:title>
+      <g:description>TEAMSPIRIT メンズ バレーボールユニフォーム [PACIFIC]のカスタムオーダーサッカーユニフォーム。上下セット4,800円（定価9,600円・50%OFF/パンツ・背番号・チーム名・ロゴ昇華プリント代すべて込み）。シャツ単品3,500円。1枚から全国注文OK！LINEで簡単デザイン相談受付中。</g:description>
+      <g:link>https://team-spirit.store/products/volleyball-pacific/?size=2XL</g:link>
+      <g:image_link>https://team-spirit.store/uploads/volleyball/pacific-player-front-back.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4800 JPY</g:price>
+      <g:brand>TEAMSPIRIT-JP</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:color>ブルー/ホワイト</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>JP</g:size_system>
+      <g:size_type>regular</g:size_type>
+      <g:gender>male</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:item_group_id>volleyball-pacific</g:item_group_id>
       <g:shipping>
         <g:country>JP</g:country>
         <g:price>600 JPY</g:price>

@@ -1663,3 +1663,26 @@ footer, .footer { margin-top: 16px !important; padding-top: 28px !important; }
 .vb-size-table-wrap{overflow-x:auto;margin-top:12px;border:1px solid rgba(148,163,184,.24);border-radius:10px}.vb-size-table{border-collapse:collapse;width:100%;min-width:520px;font-size:13px;text-align:center}.vb-size-table th,.vb-size-table td{padding:11px 13px;border-bottom:1px solid rgba(148,163,184,.2)}.vb-size-table thead th{background:#173144;color:#f8fafc}.vb-size-table tbody th{background:rgba(255,255,255,.05);text-align:left;white-space:nowrap}.vb-size-table tbody tr:last-child th,.vb-size-table tbody tr:last-child td{border-bottom:0}
 .vb-size-note,.vb-price-note{margin:10px 0 0;color:#cbd5e1;font-size:12px;line-height:1.7}.vb-order-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.vb-order-cta a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;padding:0 18px;border-radius:9px;text-decoration:none;font-size:14px;font-weight:800}.vb-order-cta .vb-line{background:#06c755;color:#fff}.vb-order-cta .vb-contact{border:1px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
 @media(max-width:600px){.volleyball-details{padding:17px;margin:22px 0}.volleyball-details h2{font-size:19px}.vb-price-row{align-items:flex-start;flex-direction:column;gap:8px}.vb-price strong{font-size:23px}.vb-order-cta{display:grid;grid-template-columns:1fr}.vb-order-cta a{width:100%;box-sizing:border-box}}
+
+/* Related product cards */
+.related-products-section{margin:48px 0 28px;color:#f8fafc}
+.related-products-section>h3{margin:0 0 18px;font-size:clamp(19px,2vw,24px);line-height:1.4;color:inherit}
+.related-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.related-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid rgba(148,163,184,.24);border-radius:14px;background:rgba(15,20,29,.92);color:#f8fafc!important;text-decoration:none!important;box-shadow:0 10px 26px rgba(0,0,0,.18);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.related-card:hover{transform:translateY(-4px);border-color:rgba(45,212,191,.65);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+.related-card:focus-visible{outline:3px solid #2dd4bf;outline-offset:3px}
+.related-pic{display:block;overflow:hidden;aspect-ratio:1/1;background:#111827}
+.related-pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.related-card:hover .related-pic img{transform:scale(1.035)}
+.related-info{display:flex;flex:1;flex-direction:column;gap:11px;padding:14px}
+.related-title{display:-webkit-box;min-height:3em;overflow:hidden;color:#f8fafc;font-size:14px;font-weight:800;line-height:1.5;text-decoration:none;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.related-price-box{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.related-price{color:#5eead4;font-size:18px;font-weight:900;white-space:nowrap}
+.related-badge{padding:4px 8px;border:1px solid rgba(45,212,191,.28);border-radius:999px;background:rgba(13,148,136,.15);color:#99f6e4;font-size:11px;font-weight:800}
+.related-button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;margin-top:auto;border-radius:9px;background:#0f766e;color:#fff;font-size:13px;font-weight:900;letter-spacing:.02em;text-decoration:none;transition:background .2s ease}
+.related-button::after{content:"→";font-size:16px;transition:transform .2s ease}
+.related-card:hover .related-button{background:#0d9488}
+.related-card:hover .related-button::after{transform:translateX(3px)}
+@media(max-width:900px){.related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.related-info{padding:12px}.related-title{font-size:13px}}
+@media(max-width:420px){.related-grid{gap:9px}.related-info{gap:8px;padding:10px}.related-price{font-size:16px}.related-badge{font-size:10px}.related-button{min-height:40px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.related-card,.related-pic img,.related-button::after{transition:none}.related-card:hover{transform:none}.related-card:hover .related-pic img{transform:none}}

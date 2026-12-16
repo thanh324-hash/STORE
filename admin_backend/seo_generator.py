@@ -4,7 +4,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 from xml.etree import ElementTree as ET
 
 
@@ -255,7 +255,7 @@ def page(title, description, canonical_path, body, schema, site, robots="index, 
     if isinstance(schema, dict):
         if "@graph" in schema:
             for item in schema["@graph"]:
-                if item.get("@type") == "Product" and item.get("image"):
+                if item.get("@type") in ("Product", "ProductGroup") and item.get("image"):
                     imgs = item.get("image")
                     schema_image = imgs[0] if isinstance(imgs, list) else str(imgs)
                     break
@@ -271,10 +271,10 @@ def page(title, description, canonical_path, body, schema, site, robots="index, 
 
     is_product = False
     if isinstance(schema, dict):
-        if schema.get("@type") == "Product":
+        if schema.get("@type") in ("Product", "ProductGroup"):
             is_product = True
         elif "@graph" in schema:
-            is_product = any(item.get("@type") == "Product" for item in schema["@graph"])
+            is_product = any(item.get("@type") in ("Product", "ProductGroup") for item in schema["@graph"])
 
     og_type = "product" if is_product else "website"
 
@@ -296,7 +296,7 @@ def page(title, description, canonical_path, body, schema, site, robots="index, 
     if canonical_path.startswith(("/collections/", "/products/")):
         storefront_class += " storefront-shopping"
 
-    return f"""<!doctype html><html lang="ja"><head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-G78TR6SZLW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-G78TR6SZLW');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}"><meta name="robots" content="{robots}"><meta name="theme-color" content="#0b1120"><meta name="format-detection" content="telephone=no"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="ja-JP" href="{canonical}"><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="dns-prefetch" href="https://www.googletagmanager.com"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/seo-pages.css?v=20260815-3"><link rel="stylesheet" href="/assets/contact-icons.css"><link rel="stylesheet" href="/assets/support-chat.css?v=20260815-10">{extra_head}<meta property="og:type" content="{og_type}"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="TEAMSPIRIT-JP"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{canonical}">{image_meta}<script type="application/ld+json">{encoded_schema}</script>{storefront_layout}<script src="/assets/google-customer-reviews.js?v=20261208-1" defer></script></head><body class="{storefront_class}">{header()}<main>{body}</main>{footer(site)}{extra_scripts}{support_scripts}</body></html>"""
+    return f"""<!doctype html><html lang="ja"><head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-G78TR6SZLW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-G78TR6SZLW');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}"><meta name="robots" content="{robots}"><meta name="theme-color" content="#0b1120"><meta name="format-detection" content="telephone=no"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="ja-JP" href="{canonical}"><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="dns-prefetch" href="https://www.googletagmanager.com"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/seo-pages.css?v=20261216-product-data"><link rel="stylesheet" href="/assets/contact-icons.css"><link rel="stylesheet" href="/assets/support-chat.css?v=20260815-10">{extra_head}<meta property="og:type" content="{og_type}"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="TEAMSPIRIT-JP"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{canonical}">{image_meta}<script type="application/ld+json">{encoded_schema}</script>{storefront_layout}<script src="/assets/google-customer-reviews.js?v=20261208-1" defer></script></head><body class="{storefront_class}">{header()}<main>{body}</main>{footer(site)}{extra_scripts}{support_scripts}</body></html>"""
 
 
 def product_card(product):
@@ -586,6 +586,11 @@ def volleyball_product_page(product, site):
     old_price = str(product.get("oldPrice") or "¥9,600")
     discount = discount_percent(product) or 50
     size_rows = product.get("sizeChart") if isinstance(product.get("sizeChart"), list) else []
+    size_values = [str(row.get("size") or "").strip() for row in size_rows if isinstance(row, dict) and str(row.get("size") or "").strip()]
+    if not size_values:
+        size_values = ["M"]
+    merchant_color = str(product.get("merchantColor") or MERCHANT_COLORS.get(str(product.get("id") or "")) or "").strip()
+    size_options_html = "".join(f'<option value="{escape(size, quote=True)}">{escape(size)}</option>' for size in size_values)
     sizes = "".join(f'<th scope="col">{escape(str(row.get("size") or ""))}</th>' for row in size_rows)
     def cells(key):
         return "".join(f'<td>{escape(str(row.get(key) or "—"))}</td>' for row in size_rows)
@@ -593,24 +598,41 @@ def volleyball_product_page(product, site):
     body = f'''<nav class="breadcrumbs" aria-label="現在位置"><a href="/">ホーム</a> / <a href="/collections/volleyball/">バレーボール</a> / {escape(name)}</nav>
 <article class="product-detail"><section class="product-gallery"><div class="product-gallery-main"><img src="{escape(main_image, quote=True)}" width="900" height="900" decoding="async" fetchpriority="high" alt="{escape(name, quote=True)} バレーボールユニフォーム"></div><div class="product-thumbnails" aria-label="商品画像">{gallery_html}</div></section>
 <section class="product-info"><p class="eyebrow">TEAMSPIRIT VOLLEYBALL COLLECTION</p><h1>{escape(name)}</h1><p class="lead">{escape(description)}</p><div class="product-price"><del>{escape(old_price)}</del> <strong>{escape(price)}</strong> <span>{discount}% OFF</span></div><p>セット内容：バレーボールシャツ・ショーツ。サイズやチーム名・背番号などのカスタム内容はご注文前にご相談ください。</p><a class="button" href="https://lin.ee/qE1TJJ5" target="_blank" rel="noopener">サイズ・団体注文をLINEで相談</a></section></article>
+<section class="vb-merchant-attributes" aria-label="商品カラーとサイズ"><p><strong>カラー</strong><span>{escape(merchant_color or "お問い合わせください")}</span></p><label for="vb-size-select"><strong>サイズ</strong><select id="vb-size-select" name="size">{size_options_html}</select></label><span id="vb-selected-size" class="vb-selected-size" aria-live="polite"></span></section>
 <section class="volleyball-details" aria-labelledby="vb-details-title"><h2 id="vb-details-title">価格・セット内容・サイズ</h2><div class="vb-price-row"><div class="vb-price-label">上下セット（バレーボールシャツ＋ショーツ）<small>表示価格は上下セットの価格です。チーム名・背番号などのご希望はご注文前にご相談ください。</small></div><div class="vb-price"><del>{escape(old_price)}</del><strong>{escape(price)}</strong><em>{discount}% OFF</em></div></div>
 <h3 style="margin-top:22px">シャツのサイズ表（製品実寸）</h3><div class="vb-size-table-wrap"><table class="vb-size-table"><thead><tr><th scope="col">サイズ</th>{sizes}</tr></thead><tbody><tr><th scope="row">着丈（cm）</th>{cells("length")}</tr><tr><th scope="row">身幅（cm）</th>{cells("chest")}</tr><tr><th scope="row">身長目安（cm）</th>{cells("height")}</tr></tbody></table></div>
 <p class="vb-size-note">サイズ表はシャツの実寸です。測定方法により1〜2cm程度の誤差が生じる場合があります。ショーツのサイズ、単品価格、サイズ選びについてはご注文前にお問い合わせください。</p><p class="vb-price-note">セット内容：シャツ・ショーツ。デザイン、チーム名・背番号の追加方法、納期はご注文内容に合わせてご案内します。</p><div class="vb-order-cta"><a class="vb-line" href="https://lin.ee/qE1TJJ5" target="_blank" rel="noopener">LINEでサイズ・注文を相談</a><a class="vb-contact" href="/contact/">お問い合わせフォーム</a></div></section>
 <section class="product-description"><h2>{escape(name)}について</h2><p>{escape(description)}</p><h2>カスタムバレーボールウェア</h2><p>サイズ、チーム名、背番号、カラーのご希望を伺い、注文内容と納期をご案内します。サイズ表はシャツの実寸です。ショーツの寸法や単品価格は事前にお問い合わせください。</p></section>'''
+    variants = []
+    for size in size_values:
+        size_suffix = re.sub(r"[^A-Za-z0-9]+", "-", size).strip("-")
+        variants.append({
+            "@type": "Product",
+            "name": f"{name} - {size}",
+            "sku": f"{product.get('id')}-{size_suffix}",
+            "size": size,
+            "color": merchant_color or None,
+            "image": [absolute_url(value) for value in gallery],
+            "offers": {
+                "@type": "Offer",
+                "url": SITE_URL + path + "?size=" + quote(size),
+                "priceCurrency": "JPY",
+                "price": price_number(price),
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+            },
+        })
     schema = {
         "@context": "https://schema.org",
-        "@type": "Product",
+        "@type": "ProductGroup",
         "name": name,
-        "sku": str(product.get("id") or slug),
+        "productGroupID": str(product.get("id") or slug),
+        "variesBy": ["https://schema.org/size"],
         "category": "Sporting Goods > Team Sports > Volleyball > Volleyball Uniforms",
         "description": description,
         "image": [absolute_url(value) for value in gallery],
         "brand": {"@type": "Brand", "name": BRAND},
-        "offers": {
-            "@type": "Offer", "url": SITE_URL + path, "priceCurrency": "JPY",
-            "price": price_number(price), "availability": "https://schema.org/InStock",
-            "itemCondition": "https://schema.org/NewCondition",
-        },
+        "hasVariant": variants,
     }
     breadcrumb = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "ホーム", "item": SITE_URL + "/"},
@@ -618,8 +640,9 @@ def volleyball_product_page(product, site):
         {"@type": "ListItem", "position": 3, "name": name, "item": SITE_URL + path},
     ]}
     schema_graph = {"@context": "https://schema.org", "@graph": [schema, breadcrumb]}
-    extra_head = ""
-    extra_scripts = '<script>document.querySelectorAll("[data-gallery-src]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".product-thumbnail").forEach(x=>x.classList.toggle("active",x===b));document.querySelector(".product-gallery-main img").src=b.dataset.gallerySrc}));</script>'
+    extra_head = '<link rel="stylesheet" href="/assets/volleyball-product-details.css?v=20261216-product-data">'
+    allowed_sizes = json.dumps(size_values, ensure_ascii=False)
+    extra_scripts = f'''<script>document.querySelectorAll("[data-gallery-src]").forEach(b=>b.addEventListener("click",()=>{{document.querySelectorAll(".product-thumbnail").forEach(x=>x.classList.toggle("active",x===b));document.querySelector(".product-gallery-main img").src=b.dataset.gallerySrc}}));(()=>{{const select=document.getElementById("vb-size-select");const label=document.getElementById("vb-selected-size");const sizes={allowed_sizes};if(!select)return;const params=new URLSearchParams(location.search);const requested=params.get("size");select.value=sizes.includes(requested)?requested:(sizes.includes("M")?"M":sizes[0]);const sync=()=>{{if(label)label.textContent="選択中: "+select.value;const next=new URL(location.href);next.searchParams.set("size",select.value);history.replaceState(null,"",next)}};select.addEventListener("change",sync);if(requested&&sizes.includes(requested)){{if(label)label.textContent="選択中: "+requested}}else{{sync()}}}})();</script>'''
     return path, page(f"{name} | バレーボールユニフォーム | TEAMSPIRIT-JP", description, path, body, schema_graph, site, extra_head=extra_head, extra_scripts=extra_scripts)
 
 
@@ -918,6 +941,7 @@ if(sizeCard){
               <span class="related-price">¥4,800</span>
               <span class="related-badge">上下セット (50%OFF)</span>
             </div>
+            <span class="related-button">商品詳細を見る</span>
           </div>
         </a>'''
 
@@ -1358,6 +1382,21 @@ MERCHANT_COLORS = {
     "teamspirit-jp50": "ブラック",
     "teamspirit-jp51": "ホワイト/ブラック",
     "teamspirit-jp52": "グリーン/イエロー",
+    "volleyball-aurora": "レッド/ブラック",
+    "volleyball-tidal": "ホワイト/ブルー",
+    "volleyball-volt": "イエロー/ブラック",
+    "volleyball-coral": "コーラル/ネイビー",
+    "volleyball-jade": "ホワイト/グリーン",
+    "volleyball-nebula": "パープル/ピンク",
+    "volleyball-glacier": "ホワイト/ブルー",
+    "volleyball-phoenix": "ブラック/レッド",
+    "volleyball-lime-shift": "ライムグリーン/ブラック",
+    "volleyball-royal": "パープル/ブラック",
+    "volleyball-sunrise": "オレンジ/ネイビー",
+    "volleyball-monsoon": "ターコイズ/ネイビー",
+    "volleyball-shadow": "ブラック/レッド",
+    "volleyball-lotus": "アイボリー/バーガンディ",
+    "volleyball-pacific": "ブルー/ホワイト",
 }
 
 
@@ -1371,35 +1410,47 @@ def write_merchant_feed(site_root: Path, products):
     ET.SubElement(channel, "description").text = "TEAMSPIRIT-JP オンライン注文対応商品"
     for product in products:
         price = price_number(product.get("price"))
-        color = product.get("merchantColor") or MERCHANT_COLORS.get(Path(product["image"]).stem)
+        identifier = str(product["id"])
+        color = product.get("merchantColor") or MERCHANT_COLORS.get(identifier) or MERCHANT_COLORS.get(Path(product["image"]).stem)
         if product.get("orderByInquiry") or not price or not color:
             continue
-        identifier = str(product["id"])
-        fields = {
-            "id": identifier,
-            "title": product_name(product)[:150],
-            "description": product_description(product),
-            "link": SITE_URL + f"/products/{slugify(identifier)}/?size=M",
-            "image_link": absolute_url(product["image"]),
-            "availability": "in_stock",
-            "condition": "new",
-            "price": f"{price} JPY",
-            "brand": BRAND,
-            "identifier_exists": "no",
-            "color": color,
-            "size": "M",
-            "size_system": "JP",
-            "gender": "unisex",
-            "age_group": "adult",
-        }
-        item = ET.SubElement(channel, "item")
-        for key, value in fields.items():
-            ET.SubElement(item, f"{{{namespace}}}{key}").text = value
-        for key, value in (("shipping", f"{SHIPPING_FEE_JPY} JPY"),
-                           ("free_shipping_threshold", f"{FREE_SHIPPING_THRESHOLD_JPY} JPY")):
-            rule = ET.SubElement(item, f"{{{namespace}}}{key}")
-            ET.SubElement(rule, f"{{{namespace}}}country").text = "JP"
-            ET.SubElement(rule, f"{{{namespace}}}price").text = value
+        is_volleyball = product.get("category") == "volleyball" or "volleyball" in (product.get("collections") or [])
+        size_rows = product.get("sizeChart") if isinstance(product.get("sizeChart"), list) else []
+        sizes = [str(row.get("size") or "").strip() for row in size_rows if isinstance(row, dict) and str(row.get("size") or "").strip()] if is_volleyball else ["M"]
+        sizes = sizes or ["M"]
+        product_gender = "female" if "レディース" in product_name(product) else "male" if "メンズ" in product_name(product) else "unisex"
+        for size in sizes:
+            size_suffix = re.sub(r"[^A-Za-z0-9]+", "-", size).strip("-")
+            variant_id = f"{identifier}-{size_suffix}" if is_volleyball else identifier
+            variant_link = SITE_URL + f"/products/{slugify(identifier)}/?size={quote(size)}"
+            fields = {
+                "id": variant_id,
+                "title": (f"{product_name(product)} - {size}" if is_volleyball else product_name(product))[:150],
+                "description": product_description(product),
+                "link": variant_link,
+                "image_link": absolute_url(product["image"]),
+                "availability": "in_stock",
+                "condition": "new",
+                "price": f"{price} JPY",
+                "brand": BRAND,
+                "identifier_exists": "no",
+                "color": color,
+                "size": size,
+                "size_system": "JP",
+                "size_type": "regular",
+                "gender": product_gender,
+                "age_group": "adult",
+            }
+            if is_volleyball:
+                fields["item_group_id"] = identifier
+            item = ET.SubElement(channel, "item")
+            for key, value in fields.items():
+                ET.SubElement(item, f"{{{namespace}}}{key}").text = value
+            for key, value in (("shipping", f"{SHIPPING_FEE_JPY} JPY"),
+                               ("free_shipping_threshold", f"{FREE_SHIPPING_THRESHOLD_JPY} JPY")):
+                rule = ET.SubElement(item, f"{{{namespace}}}{key}")
+                ET.SubElement(rule, f"{{{namespace}}}country").text = "JP"
+                ET.SubElement(rule, f"{{{namespace}}}price").text = value
     ET.indent(rss, space="  ")
     ET.ElementTree(rss).write(site_root / "merchant-feed.xml", encoding="utf-8", xml_declaration=True)
 
