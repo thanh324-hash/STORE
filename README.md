@@ -1,5 +1,5 @@
-# TEAMSPIRIT-JP
+# TOTODAY
 
-Website bán hàng tiếng Hàn của TEAMSPIRIT-JP.
+Korean daily style and product showcase site.
 
-Truy cập website tại [team-spirit.store](https://team-spirit.store/).
+The GitHub Pages root redirects to `/totoday-kr/`.
