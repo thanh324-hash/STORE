@@ -4906,5 +4906,87 @@ window.IMPORTED_PRODUCTS = [
       "길이 조절형 버클"
     ],
     "source": "https://shop.tiktok.com/vn/pdp/1730088632551115011"
+  },
+  {
+    "id": "watch-1733779666141021317",
+    "name": "CINLA BM300 디지털 스포츠 시계",
+    "originalName": "Đồng hồ nam điện tử thể thao CINLA BM300",
+    "price": 72000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1733779666141021317/02.webp",
+    "images": [
+      "assets/imported/watches/1733779666141021317/01-ko.png",
+      "assets/imported/watches/1733779666141021317/02.webp",
+      "assets/imported/watches/1733779666141021317/03.webp",
+      "assets/imported/watches/1733779666141021317/04-ko.png",
+      "assets/imported/watches/1733779666141021317/05.webp"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1733779666141021317/01-ko.png",
+      "assets/imported/watches/1733779666141021317/03.webp",
+      "assets/imported/watches/1733779666141021317/04-ko.png",
+      "assets/imported/watches/1733779666141021317/05.webp"
+    ],
+    "colors": [
+      "블랙"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "디지털 화면과 버튼식 조작부를 갖춘 CINLA BM300 스포츠 시계입니다. 화면에는 요일이 표시되며 알람과 듀얼 타임을 지원하는 것으로 안내됩니다. 가벼운 실리콘 스트랩을 사용합니다. 원판매처 표기 방수 성능은 100 m이며, 5년 보증은 원판매처 안내입니다.",
+    "specs": [
+      "모델 CINLA BM300",
+      "디지털 화면 · 알람 · 요일 표시",
+      "실리콘 스트랩",
+      "원판매처 표기 방수 100 m"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1733779666141021317"
+  },
+  {
+    "id": "watch-1734125790821713410",
+    "name": "CHAXIGO 7277-1 크리에이티브 휠 쿼츠 시계",
+    "originalName": "Đồng hồ nam CHAXIGO dây silicon, mặt số xoay phát sáng, chống nước 30m, bộ máy quartz, phong cách chiến thuật độc đáo, đồng hồ tuyển xịn cá tính (Mẫu 7277 1)",
+    "price": 84000,
+    "currency": "KRW",
+    "image": "assets/imported/watches/1734125790821713410/01.webp",
+    "images": [
+      "assets/imported/watches/1734125790821713410/01.webp",
+      "assets/imported/watches/1734125790821713410/02-ko.png",
+      "assets/imported/watches/1734125790821713410/03-ko.png",
+      "assets/imported/watches/1734125790821713410/04-ko.png",
+      "assets/imported/watches/1734125790821713410/05-ko.png",
+      "assets/imported/watches/1734125790821713410/06-ko.png",
+      "assets/imported/watches/1734125790821713410/07-ko.png",
+      "assets/imported/watches/1734125790821713410/08-ko.png",
+      "assets/imported/watches/1734125790821713410/09-ko.png"
+    ],
+    "detailImages": [
+      "assets/imported/watches/1734125790821713410/10-ko.png",
+      "assets/imported/watches/1734125790821713410/11-ko.png",
+      "assets/imported/watches/1734125790821713410/12-ko.png",
+      "assets/imported/watches/1734125790821713410/13-ko.png",
+      "assets/imported/watches/1734125790821713410/14-ko.png",
+      "assets/imported/watches/1734125790821713410/15-ko.png",
+      "assets/imported/watches/1734125790821713410/16-ko.png"
+    ],
+    "colors": [
+      "블랙",
+      "레드",
+      "블루",
+      "그린",
+      "오렌지"
+    ],
+    "category": "watches",
+    "imported": true,
+    "description": "정밀 계기와 자동차 휠을 모티프로 삼은 회전형 다이얼이 특징인 남녀공용 CHAXIGO Creative Wheels 7277-1입니다. 44 mm 합금 케이스, 미네랄 글라스, 유연한 고무 스트랩, 쿼츠 무브먼트를 사용합니다. 야광 표시로 조명이 어두운 곳에서도 시간을 확인할 수 있습니다.\n\n케이스 지름은 44 mm, 두께는 12 mm, 무게는 약 83.9 g입니다. 원판매처 표기 방수 성능은 30 m로, 비나 물이 가볍게 튀는 정도의 일상 사용을 기준으로 합니다. 수영·잠수·뜨거운 물 사용을 피하고, 젖었거나 물속에 있을 때 버튼을 누르지 마세요. 물이 묻으면 닦아서 말려 주세요. 수작업 측정으로 1–3 mm 오차가 있을 수 있습니다.\n\n기본 구성은 7277-1 시계 1개와 원래 포장입니다. 회전형 다이얼은 장식과 시간 확인을 위한 기능입니다.",
+    "specs": [
+      "모델 FASHION-7277-1",
+      "회전 휠 다이얼 · 야광 표시",
+      "합금 케이스 · 미네랄 글라스 · 고무 스트랩",
+      "케이스 44 × 12 mm · 무게 약 83.9 g",
+      "판매처 표기 생활 방수 30 m"
+    ],
+    "source": "https://shop.tiktok.com/vn/pdp/1734125790821713410",
+    "video": "assets/imported/watches/1734125790821713410/product.mp4",
+    "hasSourceVideo": true
   }
 ];
